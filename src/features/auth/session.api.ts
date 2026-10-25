@@ -36,7 +36,22 @@ export async function fetchProfileApi(userId: string): Promise<UserProfile | nul
       .eq('id', userId)
       .maybeSingle()
 
-    return error || !data
+    if (error) {
+      const fallback = await supabase
+        .from('profiles')
+        .select('id,role,full_name')
+        .eq('id', userId)
+        .maybeSingle()
+      if (fallback.data && !fallback.error) {
+        return {
+          ...fallback.data,
+          role: (fallback.data.role as 'admin' | 'customer') || 'customer',
+        } as UserProfile
+      }
+      return null
+    }
+
+    return !data
       ? null
       : ({ ...data, role: (data.role as 'admin' | 'customer') || 'customer' } as UserProfile)
   } catch {
