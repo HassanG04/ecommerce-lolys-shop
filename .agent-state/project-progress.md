@@ -1,3 +1,17 @@
+## Codex — Interview study guide — 2026-11-12
+
+Current task: Documentation follow-up to the project portfolio for Hassan’s interview preparation.
+
+Completed: Wrote a standalone English brief with a spoken pitch, implementation decisions, incident evidence, forecasting limits and mock interview questions. Attribution distinguishes Hassan’s decisions, agent contributions and owner checks.
+
+Files changed: `details.md` and this shared progress entry.
+
+Tests executed: Document checks cover Markdown formatting, cited file revisions and the standalone delivery copy. No application or database behavior changed.
+
+Problems found: The primary checkout predates the profile and password-recovery fixes. The guide uses cited revisions and the owner’s later hosted acceptance record.
+
+Next action: Share the root `details.md` with an interview-prep LLM and start with the role and personal contribution questions.
+
 ## Codex — T-2.04b — 2026-10-29
 
 Current task: T-2.04b; review branch agent/T-2.04b-password-recovery, draft PR #62. Completing CI environment repairs discovered during review, then carrying them into dependent draft PRs #63 and #64.
