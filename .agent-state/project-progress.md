@@ -1,3 +1,17 @@
+## Codex — Repository finalization — 2026-12-11
+
+Current task: Owner-authorized GitHub consolidation on `agent/T-8.11-repository-finalization` from cleaned documentation commit `11f63b8` and main `5457fc9`.
+
+Completed: Inventoried 20 remote branches and 18 open PRs, preserved 39 initial branch tips as pushed backup tags, and retained a local Git bundle. Combined the schema-permission repair, inline editor repair, CSV database/UI stack, owner-run feature installer, historical cleanup manifest, README diagrams, Finale portfolio and interview guide. Preserved both sides of progress conflicts and append-only migrations. Dependency updates are being verified together with aligned React/React DOM and Vitest/coverage versions.
+
+Files changed: Consolidated branch diff and `docs/handoff/REPOSITORY-FINALIZATION-2026-12-11.md`; no hosted database writes. Existing workflow SHA pins remain pinned.
+
+Tests executed: Initial branch CI inspected. Combined verification is in progress; historical green runs do not establish the combined result.
+
+Problems found: Three older PRs have documentation conflicts; separately bumped React and Vitest packages have incompatible pairs. Main requires up-to-date checks and one approving review. The old cozy prototype is superseded by later main repairs and is preserved for recovery instead of reintroduced. Local database stacks stay retired per owner instruction.
+
+Next action: Complete combined checks, publish one review PR, retire superseded reviews/branches after their replacement is preserved, and use the ordinary GitHub merge path without changing review or security rules.
+
 ## Anti-Gravity — Local workspace cleanup & README visual enhancement — 2026-12-11
 
 Current task: Clean local workspace clutter and stale `.tools/` worktrees, enhance `README.md` with brand-matched architecture/pipeline/workflow SVG diagrams and UI showcase captures, and prepare a clean branch off `origin/main` (`5457fc9`) ready to push.
@@ -44,6 +58,7 @@ Tests executed: Verified Docker ownership labels and local endpoint before remov
 Problems found: The old ci-consolidation worktree path no longer exists, so this note is stored in the surviving primary checkout. Historical local-test results remain historical; the removed databases are no longer available for reruns.
 
 Next action: Keep local Lolys stacks retired unless the owner requests local development/testing again. Recreate disposable local databases when needed; never redirect reset/test commands to Supabase Cloud. Docker Desktop remains installed so the preserved MongoDB can be used later.
+
 ## Codex — Hosted missing-feature installer — 2026-10-29
 
 ## Codex — Finale project record — 2026-10-29
@@ -134,6 +149,7 @@ Next action: Owner reviews and runs
 then returns the post-repair audit. Keep T-2.06c doing until hosted acceptance,
 migration-history reconciliation and the signed-in admin/payment flow are
 verified. Do not rerun the combined bootstrap or mark all versions applied.
+
 ## Codex — Homepage editor recovery and launch status — 2026-10-29
 
 Current task: T-3.10f on `agent/T-3.10f-hosted-content-editor`, from main
@@ -206,6 +222,7 @@ verification has been performed.
 Next action: Complete full gates and isolated browser checks, prepare the repair
 PR, inspect CI and merge only after required checks succeed. Owner must reconcile
 hosted migration history and confirm the signed-in admin flow.
+
 ## Codex — Owner-requested branch and PR cleanup — 2026-10-21
 
 Current task: Repository cleanup on `agent/T-8.11-branch-cleanup`, starting from

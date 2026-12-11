@@ -26,6 +26,8 @@
 <p align="center">
   <a href="roadmap.md">Roadmap</a> ·
   <a href="progress.md">Progress Report</a> ·
+  <a href="Finale.md">Project Portfolio</a> ·
+  <a href="details.md">Interview Study Guide</a> ·
   <a href="docs/spec/design-system.md">Design System</a> ·
   <a href="docs/spec/security-model.md">Security Model</a> ·
   <a href="docs/launch-checklist.md">Launch Checklist</a>
@@ -42,7 +44,9 @@ The bilingual storefront, checkout, customer account area, owner admin workspace
 - **Resilient profile & admin-role schema-drift recovery** — [PR #55](https://github.com/HassanG04/ecommerce-lolys-shop/pull/55) (26 October 2026)
 - **Complete email password-recovery flow** — [PR #62](https://github.com/HassanG04/ecommerce-lolys-shop/pull/62) (29 October 2026)
 
-Automated checks verify the codebase on `main`; production launch and hosted operations remain owner-controlled via the [launch checklist](docs/launch-checklist.md). See [progress.md](progress.md) and [roadmap.md](roadmap.md) for the complete task ledger, verification history, and owner sign-off gates.
+The owner reported real purchases, merchant admin onboarding, successful homepage editing, and all eleven hosted feature checks passing. The [project portfolio](Finale.md) records that acceptance and its limits. Production forecasting has a separate activation gate based on sales history, backtesting, and owner approval.
+
+The [repository finalization record](docs/handoff/REPOSITORY-FINALIZATION-2026-12-11.md) tracks consolidation of the remaining repairs, CSV export, documentation, and dependency updates. See [progress.md](progress.md) and [roadmap.md](roadmap.md) for the task ledger and historical verification. Owner-controlled checklist items retain their recorded status until their individual evidence is supplied.
 
 ## Key Features
 
@@ -285,7 +289,7 @@ npm run test:e2e         # Full Playwright browser suite (requires local Supabas
 
 ### Owner-Controlled Launch Gates
 
-Before official public launch, the shop owner verifies the hosted gates documented in [docs/launch-checklist.md](docs/launch-checklist.md):
+The shop owner maintains the hosted acceptance evidence documented in [docs/launch-checklist.md](docs/launch-checklist.md). Business use is confirmed above; the following checklist remains the operational reference:
 
 1. Hosted Cloudflare Turnstile hostnames, CAPTCHA enforcement, and auth abuse limits (T-2.12).
 2. Owner security review and staging OWASP ZAP scan (T-7.09).
