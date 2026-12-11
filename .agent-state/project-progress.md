@@ -1,3 +1,50 @@
+## Anti-Gravity — Local workspace cleanup & README visual enhancement — 2026-12-11
+
+Current task: Clean local workspace clutter and stale `.tools/` worktrees, enhance `README.md` with brand-matched architecture/pipeline/workflow SVG diagrams and UI showcase captures, and prepare a clean branch off `origin/main` (`5457fc9`) ready to push.
+
+Completed:
+
+- Switched the workspace from merged branch `agent/T-5.16-themed-instapay-qr` to fresh branch `agent/docs-readme-visuals-cleanup` off latest `origin/main` (`5457fc9`), carrying over the two November Codex progress entries (`2026-11-08` Docker retirement and `2026-11-12` interview guide) and preserving `details.md` locally via `.git/info/exclude`.
+- Reclaimed over 1.5 GB of local ignored clutter: removed 5 stale `.tools/` worktrees (`analytics-docs`, `cozy-storefront`, `interview-guide`, `merge-day-plan`, `merge-rehearsal`), pruned worktree metadata, removed temporary logs/JSONs/zips/scripts/ignored fixture PNGs and local test/Python/Supabase caches while preserving `.env`, `ip/`, `node_modules/`, tracked `.tools/layout-fixtures/*.html`, local Node `24.21.0`, and root reference documents required by `AGENTS.md`.
+- Created and visually verified four custom SVG diagrams styled in Lolys' documented cream/blush/cocoa palette under `docs/design/diagrams/`: `system-architecture.svg`, `order-instapay-workflow.svg`, `cicd-security-pipeline.svg`, and `analytics-forecast-pipeline.svg`.
+- Redesigned `README.md` with navigation links, all four SVG diagrams, curated Arabic RTL light/dark QA captures from `docs/qa/rtl/`, updated merged-PR status through PR #62, repository layout, and required operational links (`docs/runbooks/weekly.md`).
+
+Files changed: `README.md`, `.agent-state/project-progress.md`, `docs/design/diagrams/system-architecture.svg`, `docs/design/diagrams/order-instapay-workflow.svg`, `docs/design/diagrams/cicd-security-pipeline.svg`, `docs/design/diagrams/analytics-forecast-pipeline.svg`.
+
+Tests executed: Using Node `v24.21.0` (`.nvmrc`), verified `check:migrations`, `check:sql`, `check:tokens`, `check:supply-chain`, `check:i18n`, `lint`, `format:check`, `typecheck`, `test:unit` (917 application tests across 81 files passed; 204 Node tooling tests with 196 passed, 8 skipped where local Semgrep binary is absent, 0 failures), `build`, `check:ui-build`, `check:secrets`, `check:bundle` (`199,883 / 200,000` gzip bytes under CI-equivalent empty `VITE_*` build env), and `roadmap:check` (154 valid tasks). Rendered all four SVGs at 2x scale in headless Chromium and visually inspected every output.
+
+Problems found: A raw local build with the untracked hosted `.env` present inlined ~263 extra gzip bytes of public URL/key strings into the initial chunk (`200,146 / 200,000`); verified the CI-equivalent build passes cleanly at `199,883 / 200,000` with zero changes to `src/`. No remote push, merge, or hosted modification performed.
+
+Next action: Owner pushes branch `agent/docs-readme-visuals-cleanup` to `origin` and opens/merges a pull request into `main`.
+
+## Codex — Interview study guide — 2026-11-12
+
+Current task: Documentation follow-up to the project portfolio for Hassan’s interview preparation.
+
+Completed: Wrote a standalone English brief with a spoken pitch, implementation decisions, incident evidence, forecasting limits and mock interview questions. Attribution distinguishes Hassan’s decisions, agent contributions and owner checks.
+
+Files changed: `details.md` and this shared progress entry.
+
+Tests executed: Document checks cover Markdown formatting, cited file revisions and the standalone delivery copy. No application or database behavior changed.
+
+Problems found: The primary checkout predates the profile and password-recovery fixes. The guide uses cited revisions and the owner’s later hosted acceptance record.
+
+Next action: Share the root `details.md` with an interview-prep LLM and start with the role and personal contribution questions.
+
+## Codex — Local Docker retirement — 2026-11-08
+
+Current task: Owner-requested removal of the local Lolys/Supabase Docker stacks now that the shop uses Supabase Cloud. Owner explicitly requested that the unrelated MongoDB container and data be kept.
+
+Completed: Removed 32 containers, 9 named database/storage/runtime volumes, 4 networks and 12 Supabase images from the verified local Docker Desktop Linux context. The four retired projects are `supabase`, `lolys-db-integration`, `lolys-ci-auth-repair` and `lolys-approval-test`. MongoDB's container, image and two volumes were preserved. No cloud requests or database mutations were performed; application source, migrations and tests remain available.
+
+Files changed: This shared progress entry. Ignored `.tools/retire-lolys-docker.local.ps1` and `.tools/docker-retirement-inventory.local.json` record the scoped cleanup and resource identities without environment variables or credentials.
+
+Tests executed: Verified Docker ownership labels and local endpoint before removal; checked that no retained container used the target images, volumes or networks. After deletion, Docker listed only `infallible_zhukovsky`, `mongo:latest` and its two existing volumes, with zero running containers. Docker Desktop shutdown succeeded; Desktop/backend processes were absent and the retired stack ports had no listeners. Git whitespace check passed. No build or database tests were run because this was a local runtime removal, not a code change.
+
+Problems found: The old ci-consolidation worktree path no longer exists, so this note is stored in the surviving primary checkout. Historical local-test results remain historical; the removed databases are no longer available for reruns.
+
+Next action: Keep local Lolys stacks retired unless the owner requests local development/testing again. Recreate disposable local databases when needed; never redirect reset/test commands to Supabase Cloud. Docker Desktop remains installed so the preserved MongoDB can be used later.
+
 ## Codex — T-2.04b — 2026-10-29
 
 Current task: T-2.04b; review branch agent/T-2.04b-password-recovery, draft PR #62. Completing CI environment repairs discovered during review, then carrying them into dependent draft PRs #63 and #64.

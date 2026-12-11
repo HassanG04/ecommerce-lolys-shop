@@ -1,0 +1,244 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" role="img" aria-labelledby="title desc">
+  <title id="title">Lolys' Accessories &amp; Home — CI/CD Quality, Security &amp; Deployment Pipeline</title>
+  <desc id="desc">Pipeline diagram showing PR and push triggers, zero-trust pinned runner setup, nine parallel GitHub Actions CI jobs covering static analysis, unit tests, bundle budget, local Supabase pgTAP and concurrency tests, Playwright E2E, Gitleaks secrets, Semgrep SAST, roadmap validation and Python analytics, protected main review gate, and controlled Cloudflare Pages, staging OWASP ZAP, and manual production database releases.</desc>
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+    <filter id="card-shadow" x="-4%" y="-6%" width="108%" height="116%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#5A3322" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrow-cocoa" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#5A3322"/>
+    </marker>
+    <marker id="arrow-rose" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B24C68"/>
+    </marker>
+    <linearGradient id="canvas-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FBF1E8"/>
+      <stop offset="100%" stop-color="#F6E6DC"/>
+    </linearGradient>
+    <linearGradient id="blush-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCE9EC"/>
+      <stop offset="100%" stop-color="#F8DCE2"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Brand Canvas -->
+  <rect x="10" y="10" width="1180" height="660" rx="24" fill="url(#canvas-grad)" stroke="#E6C8B3" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="44" y="48" class="sans" font-size="23" font-weight="700" fill="#5A3322">CI/CD Quality, Security &amp; Deployment Pipeline</text>
+  <text x="44" y="72" class="sans" font-size="13" fill="#7B5444">9 Parallel Automated PR Gates  ·  SHA-Pinned Supply Chain  ·  Controlled Staging &amp; Manual Production Releases</text>
+
+  <!-- Brand Badge -->
+  <rect x="936" y="28" width="220" height="42" rx="21" fill="url(#blush-grad)" stroke="#E8A0B2" stroke-width="1.5"/>
+  <path d="M960 41 L962.2 46.8 L968 49 L962.2 51.2 L960 57 L957.8 51.2 L952 49 L957.8 46.8 Z" fill="#D4AE7D"/>
+  <text x="977" y="54" class="sans" font-size="12.5" font-weight="700" fill="#5A3322">Lolys' Accessories &amp; Home</text>
+
+  <!-- Ribbon Divider -->
+  <line x1="44" y1="92" x2="578" y2="92" stroke="#E6C8B3" stroke-width="1.5"/>
+  <path d="M588 92 C591 86, 597 86, 600 92 C603 86, 609 86, 612 92 C609 98, 603 98, 600 92 C597 98, 591 98, 588 92 Z" fill="#F4C6D0" stroke="#E8A0B2" stroke-width="1.2"/>
+  <line x1="622" y1="92" x2="1156" y2="92" stroke="#E6C8B3" stroke-width="1.5"/>
+
+  <!-- ==================== STAGE 1: TRIGGER & RUNNER ==================== -->
+  <rect x="44" y="112" width="174" height="534" rx="18" fill="#FFFAF5" stroke="#E6C8B3" stroke-width="1.5" filter="url(#card-shadow)"/>
+  <rect x="58" y="126" width="146" height="24" rx="12" fill="#5A3322"/>
+  <text x="131" y="142" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#FFFAF5">1 · TRIGGER</text>
+
+  <rect x="58" y="164" width="146" height="136" rx="14" fill="#FBF1E8" stroke="#E6C8B3" stroke-width="1.2"/>
+  <text x="70" y="187" class="sans" font-size="13" font-weight="700" fill="#5A3322">GitHub Events</text>
+  <text x="70" y="208" class="sans" font-size="11" fill="#3B2118">• Pull Request</text>
+  <text x="70" y="226" class="sans" font-size="11" fill="#3B2118">• Push to <tspan class="mono" font-size="10">main</tspan></text>
+  <text x="70" y="244" class="sans" font-size="11" fill="#3B2118">• Cancel Stale PR</text>
+  <text x="70" y="260" class="sans" font-size="11" fill="#7B5444">  Concurrency Runs</text>
+  <text x="70" y="282" class="mono" font-size="10" font-weight="700" fill="#B24C68">contents: read</text>
+
+  <rect x="58" y="314" width="146" height="178" rx="14" fill="url(#blush-grad)" stroke="#E8A0B2" stroke-width="1.2"/>
+  <text x="70" y="336" class="sans" font-size="13" font-weight="700" fill="#5A3322">Hardened Runner</text>
+  <text x="70" y="356" class="sans" font-size="11" fill="#3B2118">• 40-char SHA Pins</text>
+  <text x="70" y="373" class="sans" font-size="11" fill="#3B2118">• Node <tspan class="mono" font-size="10">24.21.0</tspan></text>
+  <text x="70" y="390" class="sans" font-size="11" fill="#3B2118">• Python <tspan class="mono" font-size="10">3.12</tspan></text>
+  <text x="70" y="408" class="sans" font-size="11" fill="#3B2118">• <tspan class="mono" font-size="9.5">npm ci --ignore-</tspan></text>
+  <text x="70" y="421" class="mono" font-size="9.5" fill="#3B2118">  scripts</text>
+  <text x="70" y="439" class="sans" font-size="11" fill="#3B2118">• <tspan class="mono" font-size="9.5">npm audit</tspan></text>
+  <text x="70" y="452" class="mono" font-size="9.5" fill="#3B2118">  signatures</text>
+  <text x="70" y="474" class="sans" font-size="10.5" font-weight="600" fill="#B24C68">• Zero Cloud Secrets</text>
+
+  <rect x="58" y="506" width="146" height="124" rx="14" fill="#2A1D19" stroke="#4A342C" stroke-width="1.2"/>
+  <text x="70" y="529" class="sans" font-size="12.5" font-weight="700" fill="#F0A9BA">Local Gate</text>
+  <text x="70" y="550" class="mono" font-size="10.5" font-weight="700" fill="#F6E9DF">npm run verify</text>
+  <text x="70" y="570" class="sans" font-size="11" fill="#C9B0A2">12 local checks</text>
+  <text x="70" y="586" class="sans" font-size="11" fill="#C9B0A2">run before PR</text>
+  <text x="70" y="602" class="sans" font-size="11" fill="#C9B0A2">submission</text>
+
+  <!-- Arrow Stage 1 -> Stage 2 -->
+  <line x1="218" y1="378" x2="238" y2="378" stroke="#5A3322" stroke-width="2.2" marker-end="url(#arrow-cocoa)"/>
+
+  <!-- ==================== STAGE 2: 9 PARALLEL CI JOBS ==================== -->
+  <rect x="242" y="112" width="494" height="534" rx="18" fill="#FFFAF5" stroke="#B24C68" stroke-width="1.8" filter="url(#card-shadow)"/>
+  <rect x="256" y="126" width="286" height="24" rx="12" fill="#B24C68"/>
+  <text x="399" y="142" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#FFFAF5">2 · PARALLEL CI MATRIX (9 JOBS)</text>
+  <rect x="550" y="126" width="172" height="24" rx="12" fill="#FCE9EC" stroke="#E8A0B2" stroke-width="1"/>
+  <text x="636" y="142" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#B24C68">.github/workflows/ci.yml</text>
+
+  <!-- Row A: Code & Build Integrity -->
+  <text x="258" y="170" class="sans" font-size="10.5" font-weight="700" fill="#7B5444" letter-spacing="0.6">CODE &amp; BUILD INTEGRITY</text>
+
+  <rect x="256" y="178" width="148" height="132" rx="12" fill="#FBF1E8" stroke="#E6C8B3" stroke-width="1.2"/>
+  <rect x="266" y="188" width="60" height="19" rx="9" fill="#5A3322"/>
+  <text x="296" y="201" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#FFFAF5">static</text>
+  <text x="266" y="224" class="sans" font-size="10.5" fill="#3B2118">• Supply-chain &amp; pins</text>
+  <text x="266" y="240" class="sans" font-size="10.5" fill="#3B2118">• Append-only SQL</text>
+  <text x="266" y="256" class="sans" font-size="10.5" fill="#3B2118">• ESLint &amp; Prettier</text>
+  <text x="266" y="272" class="sans" font-size="10.5" fill="#3B2118">• Design tokens</text>
+  <text x="266" y="288" class="sans" font-size="10.5" fill="#3B2118">• Strict TS &amp; i18n</text>
+
+  <rect x="415" y="178" width="148" height="132" rx="12" fill="#FBF1E8" stroke="#E6C8B3" stroke-width="1.2"/>
+  <rect x="425" y="188" width="52" height="19" rx="9" fill="#5A3322"/>
+  <text x="451" y="201" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#FFFAF5">unit</text>
+  <text x="425" y="224" class="sans" font-size="10.5" fill="#3B2118">• Vitest + RTL suite</text>
+  <text x="425" y="240" class="sans" font-size="10.5" fill="#3B2118">• Node tooling tests</text>
+  <text x="425" y="256" class="sans" font-size="10.5" fill="#3B2118">• Error/role guards</text>
+  <text x="425" y="272" class="sans" font-size="10.5" fill="#3B2118">• Coverage thresholds</text>
+  <text x="425" y="288" class="sans" font-size="10.5" fill="#7B5444">  (890+ app / 204 tool)</text>
+
+  <rect x="574" y="178" width="148" height="132" rx="12" fill="#FBF1E8" stroke="#E6C8B3" stroke-width="1.2"/>
+  <rect x="584" y="188" width="56" height="19" rx="9" fill="#5A3322"/>
+  <text x="612" y="201" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#FFFAF5">build</text>
+  <text x="584" y="224" class="sans" font-size="10.5" fill="#3B2118">• <tspan class="mono" font-size="9.5">tsc -b</tspan> + Vite prod</text>
+  <text x="584" y="240" class="sans" font-size="10.5" fill="#3B2118">• Excludes <tspan class="mono" font-size="9.5">/__kit</tspan></text>
+  <text x="584" y="256" class="sans" font-size="10.5" fill="#3B2118">• Dist secret scan</text>
+  <text x="584" y="272" class="sans" font-size="10.5" font-weight="600" fill="#B24C68">• Initial JS budget:</text>
+  <text x="584" y="288" class="mono" font-size="10" font-weight="700" fill="#B24C68">  &lt;= 200,000 B gzip</text>
+
+  <!-- Row B: Database, E2E & Analytics -->
+  <text x="258" y="330" class="sans" font-size="10.5" font-weight="700" fill="#7B5444" letter-spacing="0.6">DATABASE, BROWSER E2E &amp; ANALYTICS</text>
+
+  <rect x="256" y="338" width="148" height="134" rx="12" fill="url(#blush-grad)" stroke="#E8A0B2" stroke-width="1.2"/>
+  <rect x="266" y="348" width="42" height="19" rx="9" fill="#B24C68"/>
+  <text x="287" y="361" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#FFFAF5">db</text>
+  <text x="266" y="384" class="sans" font-size="10.5" fill="#3B2118">• Local Supabase CLI</text>
+  <text x="266" y="400" class="sans" font-size="10.5" fill="#3B2118">• <tspan class="mono" font-size="9.5">db:reset</tspan> + pgTAP</text>
+  <text x="266" y="416" class="sans" font-size="10.5" fill="#3B2118">• Negative guard test</text>
+  <text x="266" y="432" class="sans" font-size="10.5" fill="#3B2118">• Race concurrency</text>
+  <text x="266" y="448" class="sans" font-size="10.5" fill="#3B2118">• <tspan class="mono" font-size="9.5">db:types:check</tspan></text>
+
+  <rect x="415" y="338" width="148" height="134" rx="12" fill="url(#blush-grad)" stroke="#E8A0B2" stroke-width="1.2"/>
+  <rect x="425" y="348" width="48" height="19" rx="9" fill="#B24C68"/>
+  <text x="449" y="361" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#FFFAF5">e2e</text>
+  <text x="425" y="384" class="sans" font-size="10.5" fill="#3B2118">• Playwright Chromium</text>
+  <text x="425" y="400" class="sans" font-size="10.5" fill="#3B2118">• Storefront &amp; Admin</text>
+  <text x="425" y="416" class="sans" font-size="10.5" fill="#3B2118">• RTL / LTR &amp; A11y</text>
+  <text x="425" y="432" class="sans" font-size="10.5" fill="#3B2118">• Security &amp; CSP spec</text>
+  <text x="425" y="448" class="sans" font-size="10.5" fill="#3B2118">• Mobile LCP / CLS</text>
+
+  <rect x="574" y="338" width="148" height="134" rx="12" fill="url(#blush-grad)" stroke="#E8A0B2" stroke-width="1.2"/>
+  <rect x="584" y="348" width="82" height="19" rx="9" fill="#B24C68"/>
+  <text x="625" y="361" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#FFFAF5">analytics</text>
+  <text x="584" y="384" class="sans" font-size="10.5" fill="#3B2118">• Python 3.12 venv</text>
+  <text x="584" y="400" class="sans" font-size="10.5" fill="#3B2118">• <tspan class="mono" font-size="9.5">pytest</tspan> model suite</text>
+  <text x="584" y="416" class="sans" font-size="10.5" fill="#3B2118">• Backtest &amp; calendar</text>
+  <text x="584" y="432" class="sans" font-size="10.5" fill="#3B2118">• Ruff lint &amp; format</text>
+  <text x="584" y="448" class="sans" font-size="10.5" fill="#7B5444">• Zero cloud writes</text>
+
+  <!-- Row C: Security & Governance -->
+  <text x="258" y="492" class="sans" font-size="10.5" font-weight="700" fill="#7B5444" letter-spacing="0.6">SECURITY SCANNING &amp; GOVERNANCE</text>
+
+  <rect x="256" y="500" width="148" height="130" rx="12" fill="#FDF3DE" stroke="#E8C984" stroke-width="1.2"/>
+  <rect x="266" y="510" width="70" height="19" rx="9" fill="#8A5A00"/>
+  <text x="301" y="523" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#FFFAF5">secrets</text>
+  <text x="266" y="546" class="sans" font-size="10.5" fill="#3B2118">• Gitleaks <tspan class="mono" font-size="9.5">8.30.1</tspan></text>
+  <text x="266" y="562" class="sans" font-size="10.5" fill="#3B2118">• SHA-256 verified</text>
+  <text x="266" y="578" class="sans" font-size="10.5" fill="#3B2118">• Full Git history</text>
+  <text x="266" y="594" class="sans" font-size="10.5" fill="#3B2118">• Redaction self-test</text>
+  <text x="266" y="610" class="sans" font-size="10.5" fill="#8A5A00">• Zero leaked keys</text>
+
+  <rect x="415" y="500" width="148" height="130" rx="12" fill="#FDF3DE" stroke="#E8C984" stroke-width="1.2"/>
+  <rect x="425" y="510" width="52" height="19" rx="9" fill="#8A5A00"/>
+  <text x="451" y="523" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#FFFAF5">sast</text>
+  <text x="425" y="546" class="sans" font-size="10.5" fill="#3B2118">• Semgrep <tspan class="mono" font-size="9.5">1.179.0</tspan></text>
+  <text x="425" y="562" class="sans" font-size="10.5" fill="#3B2118">• Digest-pinned image</text>
+  <text x="425" y="578" class="sans" font-size="10.5" fill="#3B2118">• <tspan class="mono" font-size="9.5">p/typescript</tspan> + React</text>
+  <text x="425" y="594" class="sans" font-size="10.5" fill="#3B2118">• Custom <tspan class="mono" font-size="9.5">.semgrep/</tspan></text>
+  <text x="425" y="610" class="sans" font-size="10.5" fill="#8A5A00">• Planted-bug proofs</text>
+
+  <rect x="574" y="500" width="148" height="130" rx="12" fill="#E8F5EE" stroke="#A6D4BE" stroke-width="1.2"/>
+  <rect x="584" y="510" width="72" height="19" rx="9" fill="#2A7352"/>
+  <text x="620" y="523" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#FFFAF5">roadmap</text>
+  <text x="584" y="546" class="sans" font-size="10.5" fill="#3B2118">• <tspan class="mono" font-size="9.5">roadmap:check</tspan></text>
+  <text x="584" y="562" class="sans" font-size="10.5" fill="#3B2118">• Validates task IDs</text>
+  <text x="584" y="578" class="sans" font-size="10.5" fill="#3B2118">• Dependency graph</text>
+  <text x="584" y="594" class="sans" font-size="10.5" fill="#3B2118">• Owner vs agent split</text>
+  <text x="584" y="610" class="sans" font-size="10.5" fill="#2A7352">• 152+ tasks tracked</text>
+
+  <!-- Arrow Stage 2 -> Stage 3 -->
+  <line x1="736" y1="378" x2="756" y2="378" stroke="#B24C68" stroke-width="2.2" marker-end="url(#arrow-rose)"/>
+
+  <!-- ==================== STAGE 3: MERGE GATE ==================== -->
+  <rect x="760" y="112" width="166" height="534" rx="18" fill="url(#blush-grad)" stroke="#E8A0B2" stroke-width="1.5" filter="url(#card-shadow)"/>
+  <rect x="774" y="126" width="138" height="24" rx="12" fill="#5A3322"/>
+  <text x="843" y="142" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#FFFAF5">3 · MERGE GATE</text>
+
+  <rect x="774" y="164" width="138" height="214" rx="14" fill="#FFFAF5" stroke="#E8A0B2" stroke-width="1.2"/>
+  <text x="786" y="187" class="sans" font-size="13" font-weight="700" fill="#5A3322">Protected main</text>
+  <text x="786" y="210" class="sans" font-size="11" fill="#3B2118">• PR Approval Req.</text>
+  <text x="786" y="230" class="sans" font-size="11" fill="#3B2118">• All 9 Jobs Green</text>
+  <text x="786" y="250" class="sans" font-size="11" fill="#3B2118">• Owner Review on</text>
+  <text x="786" y="266" class="sans" font-size="11" fill="#B24C68">  SEC &amp; DB Paths</text>
+  <text x="786" y="288" class="sans" font-size="11" fill="#3B2118">• Squash Merge</text>
+  <text x="786" y="308" class="sans" font-size="11" fill="#3B2118">• Auto-Delete</text>
+  <text x="786" y="324" class="sans" font-size="11" fill="#7B5444">  Merged Branch</text>
+  <text x="786" y="352" class="mono" font-size="10" font-weight="700" fill="#2A7352">Ruleset Enforced</text>
+
+  <rect x="774" y="392" width="138" height="238" rx="14" fill="#2A1D19" stroke="#4A342C" stroke-width="1.2"/>
+  <text x="786" y="416" class="sans" font-size="12.5" font-weight="700" fill="#F0A9BA">Agent Boundaries</text>
+  <text x="786" y="440" class="sans" font-size="11" fill="#F6E9DF">• No Direct Push</text>
+  <text x="786" y="456" class="sans" font-size="11" fill="#C9B0A2">  to main</text>
+  <text x="786" y="480" class="sans" font-size="11" fill="#F6E9DF">• No Self-Merge</text>
+  <text x="786" y="504" class="sans" font-size="11" fill="#F6E9DF">• No Cloud Panel</text>
+  <text x="786" y="520" class="sans" font-size="11" fill="#C9B0A2">  or Prod Writes</text>
+  <text x="786" y="544" class="sans" font-size="11" fill="#F6E9DF">• Codex + AGY</text>
+  <text x="786" y="560" class="sans" font-size="11" fill="#C9B0A2">  Peer Review</text>
+  <text x="786" y="586" class="sans" font-size="10.5" font-weight="700" fill="#7FD1A8">Human Owns</text>
+  <text x="786" y="602" class="sans" font-size="10.5" font-weight="700" fill="#7FD1A8">Launch &amp; Prod</text>
+
+  <!-- Arrows Stage 3 -> Stage 4 -->
+  <line x1="926" y1="222" x2="946" y2="222" stroke="#5A3322" stroke-width="2" marker-end="url(#arrow-cocoa)"/>
+  <line x1="926" y1="348" x2="946" y2="348" stroke="#5A3322" stroke-width="2" marker-end="url(#arrow-cocoa)"/>
+  <line x1="926" y1="474" x2="946" y2="474" stroke="#B24C68" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrow-rose)"/>
+
+  <!-- ==================== STAGE 4: RELEASE & OPS WORKFLOWS ==================== -->
+  <rect x="950" y="112" width="206" height="534" rx="18" fill="#FFFAF5" stroke="#E6C8B3" stroke-width="1.5" filter="url(#card-shadow)"/>
+  <rect x="964" y="126" width="178" height="24" rx="12" fill="#5A3322"/>
+  <text x="1053" y="142" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#FFFAF5">4 · RELEASE &amp; OPS</text>
+
+  <rect x="964" y="164" width="178" height="112" rx="14" fill="#E8F5EE" stroke="#A6D4BE" stroke-width="1.3"/>
+  <text x="976" y="186" class="sans" font-size="13" font-weight="700" fill="#2A7352">Cloudflare Pages</text>
+  <text x="976" y="206" class="sans" font-size="11" fill="#3B2118">• Static SPA Deploy</text>
+  <text x="976" y="224" class="sans" font-size="11" fill="#3B2118">• Strict <tspan class="mono" font-size="10">_headers</tspan> CSP</text>
+  <text x="976" y="242" class="sans" font-size="11" fill="#3B2118">• SPA Deep-Link Routing</text>
+  <text x="976" y="262" class="sans" font-size="10" font-weight="700" fill="#2A7352">Auto on merged main</text>
+
+  <rect x="964" y="288" width="178" height="118" rx="14" fill="#FBF1E8" stroke="#E6C8B3" stroke-width="1.2"/>
+  <text x="976" y="310" class="sans" font-size="13" font-weight="700" fill="#5A3322">Staging + OWASP ZAP</text>
+  <text x="976" y="330" class="mono" font-size="10" fill="#5A3322">db-staging.yml</text>
+  <text x="976" y="346" class="sans" font-size="10.5" fill="#3B2118">  Auto push on migrations</text>
+  <text x="976" y="366" class="mono" font-size="10" fill="#B24C68">zap.yml</text>
+  <text x="976" y="382" class="sans" font-size="10.5" fill="#3B2118">  Baseline DAST scan</text>
+  <text x="976" y="397" class="sans" font-size="10" font-weight="600" fill="#B3261E">  Blocks prod domains</text>
+
+  <rect x="964" y="418" width="178" height="110" rx="14" fill="url(#blush-grad)" stroke="#B24C68" stroke-width="1.4"/>
+  <text x="976" y="440" class="sans" font-size="13" font-weight="700" fill="#B24C68">Production DB Push</text>
+  <text x="976" y="460" class="mono" font-size="10" fill="#3B2118">db-production.yml</text>
+  <text x="976" y="478" class="sans" font-size="11" fill="#3B2118">• Manual dispatch only</text>
+  <text x="976" y="496" class="sans" font-size="11" fill="#3B2118">• Requires explicit</text>
+  <text x="976" y="514" class="mono" font-size="10.5" font-weight="700" fill="#B24C68">  "PRODUCTION" input</text>
+
+  <rect x="964" y="540" width="178" height="90" rx="14" fill="#FDF3DE" stroke="#E8C984" stroke-width="1.2"/>
+  <text x="976" y="562" class="sans" font-size="12.5" font-weight="700" fill="#8A5A00">Manual Ops Jobs</text>
+  <text x="976" y="582" class="mono" font-size="10" fill="#3B2118">forecast.yml</text>
+  <text x="976" y="598" class="sans" font-size="10.5" fill="#7B5444">  Staging / Prod manual</text>
+  <text x="976" y="616" class="mono" font-size="10" fill="#3B2118">keepalive.yml</text>
+</svg>
