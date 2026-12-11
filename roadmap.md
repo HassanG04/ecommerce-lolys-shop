@@ -805,6 +805,12 @@ Task format and the tool that reads it are defined in Appendix A. Status values:
 - **Done when:** Published values are visible in both languages, unsafe or incomplete content remains escaped and bounded, selected featured products remain active database records, all five policy routes remain reachable, and focused plus full verification pass.
 - **Verify:** `npm run verify` and focused homepage/policy tests.
 
+#### T-3.10f: Restore hosted homepage editor availability
+`status: done` `owner: agent` `needs: T-3.10c, T-3.10d` `size: M`
+- **Do:** Diagnose the reported homepage edit failure using read-only evidence. Preserve the inline mouse editor and server-controlled AAL2 writes. Handle missing content setup explicitly in both languages without fabricated settings, false saves or dashboard redirects; provide an owner-run schema check and recovery path.
+- **Done when:** Missing row/function, retry, retained draft and homepage publishing have regression evidence; verify passes; owner resolves the hosted setup and confirms publication remains on the homepage. Live data and private payment settings stay unchanged by agents.
+- **Verify:** `npm run verify`, focused content-editor tests, local browser checks, owner hosted setup audit and publish acceptance.
+
 #### T-3.11: Explicit site motion preference
 `status: done` `owner: agent` `needs: T-3.09` `size: M`
 - **Do:** Implement the owner's new explicit request: Full animations by default even with device animations off; visitor-selectable Reduced and Follow device modes. Use a persisted effective policy shared by CSS/JS, replacing conflicting direct OS guards without breaking dialogs, touch behavior, skeletons or visible content. See the latest owner follow-up.
@@ -1269,6 +1275,18 @@ Task format and the tool that reads it are defined in Appendix A. Status values:
 - **Done when:** Cairo date boundaries, year rollover, uncertain/reviewed holiday dates, no sales history, duplicate generation and unauthorized access tested. Reminders never invent uplift, change prices automatically or activate production forecasting.
 - **Verify:** `npm run db:reset && npm run db:test && npm run db:types && npm run analytics:test && npm run verify && npm run test:e2e`
 
+#### T-9.15a: Gated forecast dataset contract
+`status: done` `owner: agent` `needs: T-9.01, T-9.10` `size: M`
+- **Do:** Add the AAL2-only aggregate CSV dataset RPC, regenerated types and validated client API. Use the 56-day/30-valid-order gate and privacy rules in docs/spec/forecast-export-change.md. Split the user interface into T-9.15b to keep review size bounded.
+- **Done when:** Permissions, readiness boundaries, valid-order filtering, weighted prices, zero-sale days and identifier exclusion pass pgTAP; generated types and safe response validation are available for the UI.
+- **Verify:** npm run db:reset, db:test, db:types and verify.
+
+#### T-9.15b: Bilingual forecast CSV download
+`status: done` `owner: agent` `needs: T-9.15a` `size: M`
+- **Do:** Add the Forecast screen's disabled/progress/ready download control using the database contract. Recheck readiness regularly and at download, use formula-safe CSV and existing mapped errors, and explain current-snapshot limitations in both languages.
+- **Done when:** Seven UI/API tests cover bilingual disabled state, actual CSV content, formula protection, missing setup, changed permission/readiness and malformed results. Full verify passes.
+- **Verify:** npm run verify.
+
 ## Appendix A: Task format and the roadmap tool
 
 Task block (the tool ignores fenced code blocks, so this example is not a task):
@@ -1678,3 +1696,13 @@ What gets easier, what gets harder, what to watch.
 
 | 2026-10-26 | T-2.06c | Codex | Owner requested hosted connection review and authorized merge after verification. Live zero-row probe confirms 42703 missing profiles.avatar_url. Narrow photo compatibility preserves database role/address; other failures show safe retry; stale profile responses cannot restore privileges. All 12 local verify gates pass (908 app, 204 tooling), 28 targeted admin/security/accessibility browser tests pass, bundle 199864 bytes. Migration and hosted account acceptance remain owner actions; task stays doing. | pending |
 | 2026-10-29 | T-2.04b | Codex | Repaired email recovery destination; 9 unit cases and 2 real local Auth link journeys verify new password, old password rejection and replay denial. Combined verify passes; owner hosted deployment/retest pending. SEC-01/05/06 preserved. | pending |
+
+| 2026-10-26 | T-2.06c | Codex | Confirmed PR #55 merged at 2e298af. Owner's hosted inventory has 13 of 16 expected public tables: notification, suggestion and occasion-reminder tables and profiles.avatar_url are absent; postal-code columns exist. Migration history is absent. Prepared a read-only audit (tested on full local schema and a disposable partial schema without history/analytics) and recovery runbook. Hosted function/policy/grant comparison is pending the owner export; no production writes or fabricated migration history. | pending |
+| 2026-10-26 | T-2.06c | Codex | Compared full cloud audit: 21 analytics relations and 39 existing policies match. CRLF-aware comparison matches 36 current functions and two historical definitions; only v2 place_order and get_payment_instructions remain unresolved. Documented missing feature schema, obsolete postal checks and grant differences; prepared a targeted source/privilege export, validated read-only on full and disposable partial local databases without calling business functions. Await owner result before repair/history changes; no hosted writes. | pending |
+| 2026-10-26 | T-2.06c | Codex | Compared the supplied money-flow functions and prepared a guarded owner repair. `place_order` matches current checkout behavior after normalization; custom `get_payment_instructions` had an admin bypass and pre-approval response, so the generated repair restores owner-only PAY-007 behavior. Added explicit API-schema/private-table grants and a database test. Partial and fresh-schema rehearsals pass 681/681 pgTAP assertions each; `npm run test:unit` passes 908 app + 206 tooling tests; generator tests pass 2/2. Cloud remains unchanged; owner backup, rollback rehearsal, commit and post-repair audit are required. | [#56](https://github.com/HassanG04/ecommerce-lolys-shop/pull/56) |
+
+| 2026-10-29 | T-3.10f | Codex | Live public metadata probe finds zero visible content rows; owner audit previously lacked row/save RPC. Added safe setup handling, retained drafts and inline retry; owner read-only SQL passes locally. All 12 verify gates pass (914 app + 206 tooling, 199872 gzip bytes), eight mocked browser cases pass across languages/themes/sizes. Real purchases and store-owner admin access recorded; no role rename or hosted changes. Owner diagnostic confirms absent row/RPC. Targeted repair rehearsed on a disposable clone: rollback/commit/preservation and guard refusal pass; 25 content pgTAP assertions pass. Owner initial SQL Editor run failed on temporary-table lifetime; fresh diagnostic confirms no install and RLS enabled. Atomic replacement passes both modes and 25 assertions. Owner application/publication pending; task remains doing. | pending |
+
+| 2026-10-29 | T-3.10f | Codex/Owner | Owner applied the explicit atomic APPLY file and returned content_rows=1, settings_rls=true, save_function_exists=true. Owner confirmed homepage editor opens, publishes bilingual changes and persists on reload. All acceptance criteria met; 12 verify gates pass and final tooling 207/207. Marked done; no agent production write, merge or deployment. Remaining full-schema reconciliation stays T-2.06c. | pending |
+| 2026-10-29 | T-2.06c | Codex | Owner requested SQL for seven confirmed missing hosted features plus the CSV API. Atomic installer preserves checkout/payment/editor/MFA and existing records; explicit RLS/grants and runtime drift guards. Disposable rehearsal passes 172 DB assertions plus eight preservation/refusal scenarios. All 12 verify gates pass (917 app, 208 tooling; 199863 gzip bytes); roadmap valid at 154 tasks. Existing migrations unchanged; no hosted application claimed. Task stays doing pending owner review and hosted acceptance. | draft repair |
+| 2026-10-29 | T-2.06c | Codex | Owner returned all eleven post-installation feature_check flags true: missing feature objects/CSV API now present, postal triggers enabled, checked-table RLS enabled and payment proofs private. Hosted installation is owner-confirmed; no agent production write. Do not replay APPLY. Task remains doing pending authenticated deployed feature/account acceptance and owner PR review. Documentation-only follow-up; implementation tests remain the preceding recorded run. | #67 |

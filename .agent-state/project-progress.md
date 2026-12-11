@@ -1,3 +1,92 @@
+## Codex — Repository finalization — 2026-12-11
+
+Current task: Owner-authorized GitHub consolidation on `agent/T-8.11-repository-finalization` from cleaned documentation commit `11f63b8` and main `5457fc9`.
+
+Completed: Inventoried 20 remote branches and 18 open PRs, preserved 39 initial branch tips as pushed backup tags, and retained a local Git bundle. Combined the schema-permission repair, inline editor repair, CSV database/UI stack, owner-run feature installer, historical cleanup manifest, README diagrams, Finale portfolio and interview guide. Preserved both sides of progress conflicts and append-only migrations. Dependency updates are being verified together with aligned React/React DOM and Vitest/coverage versions.
+
+Files changed: Consolidated branch diff and `docs/handoff/REPOSITORY-FINALIZATION-2026-12-11.md`; no hosted database writes. Existing workflow SHA pins remain pinned.
+
+Tests executed: Initial branch CI inspected. Combined verification is in progress; historical green runs do not establish the combined result.
+
+Problems found: Three older PRs have documentation conflicts; separately bumped React and Vitest packages have incompatible pairs. Main requires up-to-date checks and one approving review. The old cozy prototype is superseded by later main repairs and is preserved for recovery instead of reintroduced. Local database stacks stay retired per owner instruction.
+
+Next action: Complete combined checks, publish one review PR, retire superseded reviews/branches after their replacement is preserved, and use the ordinary GitHub merge path without changing review or security rules.
+
+## Anti-Gravity — Local workspace cleanup & README visual enhancement — 2026-12-11
+
+Current task: Clean local workspace clutter and stale `.tools/` worktrees, enhance `README.md` with brand-matched architecture/pipeline/workflow SVG diagrams and UI showcase captures, and prepare a clean branch off `origin/main` (`5457fc9`) ready to push.
+
+Completed:
+
+- Switched the workspace from merged branch `agent/T-5.16-themed-instapay-qr` to fresh branch `agent/docs-readme-visuals-cleanup` off latest `origin/main` (`5457fc9`), carrying over the two November Codex progress entries (`2026-11-08` Docker retirement and `2026-11-12` interview guide) and preserving `details.md` locally via `.git/info/exclude`.
+- Reclaimed over 1.5 GB of local ignored clutter: removed 5 stale `.tools/` worktrees (`analytics-docs`, `cozy-storefront`, `interview-guide`, `merge-day-plan`, `merge-rehearsal`), pruned worktree metadata, removed temporary logs/JSONs/zips/scripts/ignored fixture PNGs and local test/Python/Supabase caches while preserving `.env`, `ip/`, `node_modules/`, tracked `.tools/layout-fixtures/*.html`, local Node `24.21.0`, and root reference documents required by `AGENTS.md`.
+- Created and visually verified four custom SVG diagrams styled in Lolys' documented cream/blush/cocoa palette under `docs/design/diagrams/`: `system-architecture.svg`, `order-instapay-workflow.svg`, `cicd-security-pipeline.svg`, and `analytics-forecast-pipeline.svg`.
+- Redesigned `README.md` with navigation links, all four SVG diagrams, curated Arabic RTL light/dark QA captures from `docs/qa/rtl/`, updated merged-PR status through PR #62, repository layout, and required operational links (`docs/runbooks/weekly.md`).
+
+Files changed: `README.md`, `.agent-state/project-progress.md`, `docs/design/diagrams/system-architecture.svg`, `docs/design/diagrams/order-instapay-workflow.svg`, `docs/design/diagrams/cicd-security-pipeline.svg`, `docs/design/diagrams/analytics-forecast-pipeline.svg`.
+
+Tests executed: Using Node `v24.21.0` (`.nvmrc`), verified `check:migrations`, `check:sql`, `check:tokens`, `check:supply-chain`, `check:i18n`, `lint`, `format:check`, `typecheck`, `test:unit` (917 application tests across 81 files passed; 204 Node tooling tests with 196 passed, 8 skipped where local Semgrep binary is absent, 0 failures), `build`, `check:ui-build`, `check:secrets`, `check:bundle` (`199,883 / 200,000` gzip bytes under CI-equivalent empty `VITE_*` build env), and `roadmap:check` (154 valid tasks). Rendered all four SVGs at 2x scale in headless Chromium and visually inspected every output.
+
+Problems found: A raw local build with the untracked hosted `.env` present inlined ~263 extra gzip bytes of public URL/key strings into the initial chunk (`200,146 / 200,000`); verified the CI-equivalent build passes cleanly at `199,883 / 200,000` with zero changes to `src/`. No remote push, merge, or hosted modification performed.
+
+Next action: Owner pushes branch `agent/docs-readme-visuals-cleanup` to `origin` and opens/merges a pull request into `main`.
+
+## Codex — Interview study guide — 2026-11-12
+
+Current task: Documentation follow-up to the project portfolio for Hassan’s interview preparation.
+
+Completed: Wrote a standalone English brief with a spoken pitch, implementation decisions, incident evidence, forecasting limits and mock interview questions. Attribution distinguishes Hassan’s decisions, agent contributions and owner checks.
+
+Files changed: `details.md` and this shared progress entry.
+
+Tests executed: Document checks cover Markdown formatting, cited file revisions and the standalone delivery copy. No application or database behavior changed.
+
+Problems found: The primary checkout predates the profile and password-recovery fixes. The guide uses cited revisions and the owner’s later hosted acceptance record.
+
+Next action: Share the root `details.md` with an interview-prep LLM and start with the role and personal contribution questions.
+
+## Codex — Local Docker retirement — 2026-11-08
+
+Current task: Owner-requested removal of the local Lolys/Supabase Docker stacks now that the shop uses Supabase Cloud. Owner explicitly requested that the unrelated MongoDB container and data be kept.
+
+Completed: Removed 32 containers, 9 named database/storage/runtime volumes, 4 networks and 12 Supabase images from the verified local Docker Desktop Linux context. The four retired projects are `supabase`, `lolys-db-integration`, `lolys-ci-auth-repair` and `lolys-approval-test`. MongoDB's container, image and two volumes were preserved. No cloud requests or database mutations were performed; application source, migrations and tests remain available.
+
+Files changed: This shared progress entry. Ignored `.tools/retire-lolys-docker.local.ps1` and `.tools/docker-retirement-inventory.local.json` record the scoped cleanup and resource identities without environment variables or credentials.
+
+Tests executed: Verified Docker ownership labels and local endpoint before removal; checked that no retained container used the target images, volumes or networks. After deletion, Docker listed only `infallible_zhukovsky`, `mongo:latest` and its two existing volumes, with zero running containers. Docker Desktop shutdown succeeded; Desktop/backend processes were absent and the retired stack ports had no listeners. Git whitespace check passed. No build or database tests were run because this was a local runtime removal, not a code change.
+
+Problems found: The old ci-consolidation worktree path no longer exists, so this note is stored in the surviving primary checkout. Historical local-test results remain historical; the removed databases are no longer available for reruns.
+
+Next action: Keep local Lolys stacks retired unless the owner requests local development/testing again. Recreate disposable local databases when needed; never redirect reset/test commands to Supabase Cloud. Docker Desktop remains installed so the preserved MongoDB can be used later.
+
+## Codex — Hosted missing-feature installer — 2026-10-29
+
+## Codex — Finale project record — 2026-10-29
+
+Current task: Documentation-only completion record on agent/T-2.06c-hosted-feature-installer.
+
+Completed: Created `Finale.md` with the delivered product capabilities, cloud architecture, Supabase/PostgreSQL and SQL work, frontend tools, security controls, analytics/data collection and forecasting boundary, project workflow, verification evidence, launch context and a portfolio gallery using tracked QA screenshots.
+
+Files changed: `Finale.md`, `.agent-state/project-progress.md`.
+
+Tests executed: Prettier formatting check, roadmap validation and secret scan are pending for this documentation change; no application code changed.
+
+Problems found: Existing progress documents contain older dated snapshots, so Finale labels current hosted feature evidence separately and does not claim that a screenshot is a live production measurement.
+
+Next action: Review the generated Finale document and use the linked gallery images for portfolio posts. Keep production forecasting manual until the documented data gates and owner activation review are complete.
+
+Current task: T-2.06c on agent/T-2.06c-hosted-feature-installer, based on main 5457fc9. Owner requested the SQL for the confirmed missing hosted features after the editor was repaired.
+
+Completed: Prepared the guarded, atomic owner-run APPLY file in draft PR #67. Owner has now returned all eleven feature_check values true: avatar_url, rls_enabled, suggestions, forecast_csv, notifications, editor_present, wishlist_demand, occasion_reminders, order_postal_guard, profile_postal_guard and payment_proofs_private. This records owner-confirmed hosted installation; no production changes were executed by the agent. Existing migration files are unchanged.
+
+Files changed: docs/runbooks/hosted-features-APPLY.sql, hosted-features-CHECK.sql, hosted-features-2026-10-29.md, hosted-features/ fragments and CSV regression fixture; scripts/build-hosted-features.mjs and tests; scripts/rehearse-hosted-features.mjs; roadmap and shared state.
+
+Tests executed: Implementation verification passed 172 local database assertions, eight preservation/rollback/refusal scenarios and all 12 verify gates (917 application tests, 208 tooling tests; zero failures/skips; bundle 199863/200000 gzip bytes). Owner's subsequent hosted feature check passes all eleven flags. This session changes evidence documentation only; fresh formatting and roadmap checks apply. No authenticated production feature journeys or new remote CI success are inferred from the SQL result.
+
+Problems found: Replaying the old combined repair would overwrite the repaired editor and older settings functions would lose InstaPay link support. This installer selects the final function versions and refuses unknown/partial installations. Historical missing postal codes require genuine owner-provided data before a global NOT NULL conversion; the installer never invents them.
+
+Next action: Do not rerun APPLY: the reported hosted objects are installed. Confirm the deployed website can save a profile photo, submit/read a suggestion, display notifications/admin reminders and read CSV readiness. Retest a fresh password-recovery link after the frontend repair deployment. PR #67 remains for owner review; no agent merge or deployment. T-2.06c stays doing until remaining hosted account/feature acceptance is recorded.
+
 ## Codex — T-2.04b — 2026-10-29
 
 Current task: T-2.04b; review branch agent/T-2.04b-password-recovery, draft PR #62. Completing CI environment repairs discovered during review, then carrying them into dependent draft PRs #63 and #64.
@@ -13,6 +102,92 @@ Problems found: Hosted schema has seven confirmed gaps; see docs/handoff/HOSTED-
 Next action: Confirm the updated CI runner checks pass on #62–64 before owner approval. Owner reviews and deploys the recovery PR, then tests a fresh hosted email link. The export contract/interface are complete locally on the dependent branches.
 
 # Shared project progress
+
+## Codex — Hosted migration-history reconciliation — 2026-10-26
+
+Current task: T-2.06c follow-up on `agent/T-2.06c-hosted-schema-audit`, based on
+merged main `2e298af`. PR #56 remains a draft; no hosted write or main merge was
+performed.
+
+Completed: Compared the full owner-supplied cloud audit with local main 2e298af.
+All 21 analytics relations, 39 existing policies, 45 indexes and 16 triggers
+match. The missing feature schema, avatar support, legacy postal guards and
+permission drift are now covered by a guarded owner-run repair. The supplied
+`place_order` matches the current checkout function after CRLF/comment/whitespace
+normalization. The supplied `get_payment_instructions` had an admin-only bypass
+and pre-approval response that violate the payment-flow specification; the repair
+reinstalls the reviewed owner-only implementation.
+
+Files changed this follow-up: docs/handoff/HOSTED-SCHEMA-INVENTORY-2026-10-26.md,
+docs/runbooks/hosted-repair-2026-10-26.md,
+docs/runbooks/hosted-repair-2026-10-26.sql,
+docs/runbooks/hosted-repair-preflight.sql,
+scripts/build-hosted-repair.mjs, scripts/build-hosted-repair.test.mjs,
+supabase/migrations/20261026100000_explicit_api_schema_permissions.sql,
+supabase/tests/database/21_notifications_and_suggestions.test.sql,
+supabase/tests/database/26_explicit_api_schema_permissions.test.sql,
+roadmap.md and this progress file.
+
+Tests executed: final `npm run verify` passed all gates with 908 application
+tests and 206 tooling tests. An earlier cold 80-worker startup timed out one
+dashboard test; the final full run and isolated dashboard rerun both passed.
+Migration, SQL, token, supply-chain, i18n, lint, formatting, typecheck, secrets
+and roadmap checks pass. The repair generator tests pass 2/2. A partial hosted-schema
+recovery rehearsal and a fresh 35-migration schema each pass all 681 pgTAP
+assertions; rollback, commit-preservation and second-application guards pass.
+Supabase CLI type generation structurally matches the tracked
+`src/types/database.types.ts` after removing CLI status text and whitespace.
+
+Problems found: Hosted migration history is absent, so the repair deliberately
+does not fabricate `supabase_migrations` records. The cloud must be backed up,
+rehearsed with the generated file's final `ROLLBACK`, then explicitly committed
+by the owner and re-audited. Existing merchant settings are preserved; no QR or
+payment recipient is changed unless the approved empty value is supplied.
+
+Next action: Owner reviews and runs
+`docs/runbooks/hosted-repair-2026-10-26.sql` in the target Supabase SQL Editor,
+then returns the post-repair audit. Keep T-2.06c doing until hosted acceptance,
+migration-history reconciliation and the signed-in admin/payment flow are
+verified. Do not rerun the combined bootstrap or mark all versions applied.
+
+## Codex — Homepage editor recovery and launch status — 2026-10-29
+
+Current task: T-3.10f on `agent/T-3.10f-hosted-content-editor`, from main
+`2e298af`. Owner confirms live homepage editing, bilingual publishing and reload
+persistence now work. Preserve draft database-recovery PR #56 and primary checkout.
+
+Completed: Owner diagnostic proved missing content row/save RPC, with RLS and
+read policies intact. Added bilingual setup guidance, homepage retry and retained
+drafts. Prepared an atomic, guarded repair from the unchanged content migration.
+Owner rehearsed successfully, then applied the dedicated APPLY file and returned
+`content_rows:1, settings_rls:true, save_function_exists:true`. Owner confirmed
+all three live editor acceptance checks. Real purchases/admin handoff recorded.
+
+Files changed: content.api.ts, content.test.ts, ContentEditor.tsx,
+ContentEditor.test.tsx, settings.test.tsx, src/i18n/contentEditor.ts,
+docs/runbooks/storefront-editor-check.sql, storefront-editor-recovery.md,
+storefront-editor-repair.sql, storefront-editor-APPLY.sql, runbooks/README.md,
+scripts/storefront-editor-repair.test.mjs, progress.md, roadmap.md and this file.
+
+Tests executed: All 12 verify gates pass (914 app, 206 tooling), followed by all
+207 tooling tests after the explicit APPLY artifact was added. Initial JS
+199872/200000 gzip bytes. Nineteen focused editor tests; eight mocked Chromium
+cases across languages/themes and 360/1280px. Local disposable schema-only clone:
+rehearsal/apply, unchanged synthetic records, MFA/RLS/audit/replay guards and all
+25 content pgTAP assertions pass. Owner live publish/reload acceptance confirmed.
+
+Problems found: First SQL wrapper failed on temporary-table lifetime (42P01).
+Owner's follow-up audit showed no partial install and RLS still enabled. Replaced
+it with an atomic DO/in-memory snapshot. A later successful rehearsal still left
+setup absent, so provided a no-edit APPLY file with explicit metadata receipt;
+that application succeeded. Two stale test fixtures were corrected; one cold
+chart import timeout passed unchanged in full reruns. No gates weakened.
+
+Next action: Owner reviews the verified repair branch/PR; no agent merge/deploy.
+T-3.10f is complete. T-2.06c still needs a fresh full cloud audit: do not replay
+PR #56's old combined repair after this narrow installation. Last SMTP evidence
+is Gmail 535; abuse controls, security scan, recovery and final launch checklist
+still need acceptance. No new database role was introduced.
 
 ## Codex — Hosted profile/admin-role repair — 2026-10-26
 
@@ -47,6 +222,36 @@ verification has been performed.
 Next action: Complete full gates and isolated browser checks, prepare the repair
 PR, inspect CI and merge only after required checks succeed. Owner must reconcile
 hosted migration history and confirm the signed-in admin flow.
+
+## Codex — Owner-requested branch and PR cleanup — 2026-10-21
+
+Current task: Repository cleanup on `agent/T-8.11-branch-cleanup`, starting from
+main `e7b7d53` after owner merge of PR #45.
+
+Completed: Verified merged PR history, backed up 54 exact branch tips to remote
+tags, removed 26 obsolete remote branches and 28 unused local refs, and closed
+incompatible ESLint 10 PR #53 under ADR-0001. Preserved seven dependency PRs,
+the unmerged cozy-storefront branch, all checked-out branches and dirty worktrees.
+
+Files changed: `.agent-state/project-progress.md` and
+`docs/handoff/BRANCH-CLEANUP-2026-10-21.md` (full recovery manifest).
+
+Tests executed: Read-only Git/GitHub inventory and merged-head ancestry checks;
+all 54 backup tags verified against exact original SHAs; atomic remote deletion
+used exact-tip leases; remote branches and remaining open PRs re-listed after
+cleanup. Changed Markdown formatting, roadmap validation (152 tasks), all seven
+weekly-runbook tests, manifest/link checks and whitespace checks pass. The prior
+README repair CI run 39618940662 completed successfully. No application or
+dependency changes, or fresh application/database run in this cleanup session.
+
+Problems found: Squash-merged branches still looked unmerged by ancestry alone.
+Three old worktrees contain uncommitted edits and remain untouched. PRs #51/#52
+have incompatible Vitest/coverage version pairs and need one coordinated update;
+PRs #46–50 have green reported checks but still require review.
+
+Next action: Review the cleanup record, reconcile the three merged repair task
+labels, review retained dependency PRs, and finish the recorded owner launch
+gates. No main push, PR merge, deployment or hosted setting change performed.
 
 ## Codex — Restore required operations link — 2026-10-21
 
