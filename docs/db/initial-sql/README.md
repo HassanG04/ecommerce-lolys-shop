@@ -1,7 +1,7 @@
 # Original SQL sections
 
 These six reference files are split verbatim at the explicit file headers of
-the supplied root `accessories_store_schema.sql`. The combined source remains
+the [original schema](../../archive/originals/accessories_store_schema.sql). The combined source remains
 unchanged. The three introductory comment lines preceding section 01 are in
 the combined source only.
 

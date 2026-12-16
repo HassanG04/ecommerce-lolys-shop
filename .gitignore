@@ -12,7 +12,6 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 analytics/.venv/
-.tools/*
-!.tools/layout-fixtures/
-.tools/layout-fixtures/*.png
+.tools/
+/details.md
 ip/

@@ -64,4 +64,7 @@ Recover a branch with `git switch -c recovered/<name> backup/finalize-2026-12-11
 
 ## Merge record
 
-[PR #72](https://github.com/HassanG04/ecommerce-lolys-shop/pull/72) records the latest checks, review and merge outcome. Check the latest commit before retiring its branch. Source PR closure alone does not establish that main contains the changes.
+[PR #72](https://github.com/HassanG04/ecommerce-lolys-shop/pull/72) merged as `f7fd652`.
+All 11 checks passed on `7a8f713`. The finalization closed 19 superseded
+reviews and retired 20 source branches. The 41 recovery tags include the
+original branch tips, PR #73 and the final integrated commit.

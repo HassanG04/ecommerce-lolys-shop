@@ -1,3 +1,17 @@
+## Codex — Repository organization — 2026-12-16
+
+Current task: Simplify the GitHub root and group references after the merge of PR #72 at `f7fd652`.
+
+Completed: Consolidated identical inputs, archived distinct originals and handovers, removed old PR drafts and redundant placeholders, and retired the obsolete cloud SQL bundle and generator. Moved tracked layout fixtures alongside their browser tests and separated screenshot output.
+
+Files changed: README, documentation index and guides, historical inputs, test fixtures, scanner and test, tooling configuration, roadmap and this log. Production code and migrations are unchanged.
+
+Tests executed: All 48 Chromium motion and layout tests passed. Verified 161 local documentation links, checked preserved file contents against `f7fd652` and validated all 157 roadmap tasks. See the cleanup PR for the full verification results.
+
+Problems found: The previous root included divergent spec drafts, duplicate files and obsolete database setup instructions. The migration directory is protected, so its placeholder remains.
+
+Next action: Review the cleanup PR against main. Keep dependency updates separate.
+
 ## Codex — Consolidation follow-up — 2026-12-16
 
 Current task: Finalize [PR #72](https://github.com/HassanG04/ecommerce-lolys-shop/pull/72) and retire superseded GitHub branches.

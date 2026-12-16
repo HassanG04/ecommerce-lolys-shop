@@ -243,34 +243,34 @@ needs the current Cloudflare URL or real catalogue data.
 
 ### Brand
 
-![Lolys brand artwork](docs/design/brand/lolys.jpeg)
+![Lolys brand artwork](../design/brand/lolys.jpeg)
 
 ### Storefront and catalogue
 
-![Storefront home in dark theme](docs/qa/rtl/01-home-dark.png)
+![Storefront home in dark theme](../qa/rtl/01-home-dark.png)
 
-![Storefront home in light theme](docs/qa/rtl/01-home-light.png)
+![Storefront home in light theme](../qa/rtl/01-home-light.png)
 
-![Category browsing](docs/qa/rtl/02-category-dark.png)
+![Category browsing](../qa/rtl/02-category-dark.png)
 
-![Product detail page](docs/qa/rtl/03-product-dark.png)
+![Product detail page](../qa/rtl/03-product-dark.png)
 
 ### Checkout and payment
 
-![Checkout with saved delivery details](docs/qa/rtl/05-checkout-dark.png)
+![Checkout with saved delivery details](../qa/rtl/05-checkout-dark.png)
 
-![InstaPay payment instructions](docs/qa/rtl/06-instapay-dark.png)
+![InstaPay payment instructions](../qa/rtl/06-instapay-dark.png)
 
-![Customer orders](docs/qa/rtl/07-orders-dark.png)
+![Customer orders](../qa/rtl/07-orders-dark.png)
 
 ### Admin workspace
 
-![Admin product management](docs/qa/rtl/08-admin-products-dark.png)
+![Admin product management](../qa/rtl/08-admin-products-dark.png)
 
-![Admin dashboard](docs/qa/rtl/09-admin-dashboard-dark.png)
+![Admin dashboard](../qa/rtl/09-admin-dashboard-dark.png)
 
 Light-theme counterparts for each QA capture are available in
-[`docs/qa/rtl/`](docs/qa/rtl/).
+[`docs/qa/rtl/`](../qa/rtl/).
 
 ## Portfolio description
 
@@ -287,13 +287,13 @@ Suggested tags: `#React` `#TypeScript` `#Supabase` `#CloudflarePages`
 
 ## Reference documents
 
-- [README](README.md)
+- [README](../../README.md)
 - [Consolidated progress report](progress.md)
-- [Roadmap](roadmap.md)
-- [Database contract](database-contract.md)
-- [Design system](design-system.md)
-- [Security model](security-model.md)
-- [Analytics plan](analytics-plan.md)
-- [Hosted feature installation guide](docs/runbooks/hosted-features-2026-10-29.md)
-- [Hosted feature status](docs/handoff/HOSTED-FEATURE-STATUS-2026-10-29.md)
-- [Launch checklist](docs/launch-checklist.md)
+- [Roadmap](../../roadmap.md)
+- [Database contract](../spec/database-contract.md)
+- [Design system](../spec/design-system.md)
+- [Security model](../spec/security-model.md)
+- [Analytics plan](../spec/analytics-plan.md)
+- [Hosted feature installation guide](../runbooks/hosted-features-2026-10-29.md)
+- [Hosted feature status](../handoff/HOSTED-FEATURE-STATUS-2026-10-29.md)
+- [Launch checklist](../launch-checklist.md)

@@ -1,23 +1,17 @@
 # Lolys' Accessories & Home — Project Progress
 
-**Updated:** 2026-10-29
-
-**Repository:** `HassanG04/ecommerce-lolys-shop`
-
-**Current repair branch:** `agent/T-3.10f-hosted-content-editor`
-
-**Latest fetched main:** `2e298af` (2026-10-29 check)
-
-**Open database recovery:** [PR #56](https://github.com/HassanG04/ecommerce-lolys-shop/pull/56),
-still draft and unmerged. Its SQL is owner-run; merging a frontend PR does not
-apply it to hosted Supabase. Profile compatibility was merged in PR #55.
+**Historical snapshot from 29 October 2026.** The phase counts below describe
+that date. For subsequent work, see the [project portfolio](Finale.md) and
+[merged consolidation PR #72](https://github.com/HassanG04/ecommerce-lolys-shop/pull/72).
+The consolidation included the database repair from PR #56. Hosted database
+changes require a separate owner operation.
 
 This file is a consolidated progress report. `roadmap.md` remains the formal
 source of truth for task status. Counts below report the roadmap's labels; this
 documentation update is not a new audit of every task's acceptance criteria.
 Recorded completion does not establish hosted setup or production sign-off.
 
-## Current position
+## Position on 29 October
 
 The shop is in **Phase 8: soft launch and stabilization**. On 2026-10-29 the owner
 confirmed that real purchases have occurred and the store owner was granted the
@@ -28,7 +22,7 @@ The homepage editor is repaired. The owner's October 29 diagnostic confirmed
 missing content setup. After local rehearsal, the owner applied the targeted SQL
 and confirmed one content row, the save function and enabled RLS. The owner then
 confirmed inline bilingual publishing and persistence after reload. See
-[editor recovery](docs/runbooks/storefront-editor-recovery.md).
+[editor recovery](../runbooks/storefront-editor-recovery.md).
 
 Roadmap status at the last check:
 

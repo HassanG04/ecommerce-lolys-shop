@@ -47,8 +47,9 @@ npx playwright test --config playwright.motion.config.ts
 npm run verify
 ```
 
-The browser config contains 16 motion checks and 12 responsive cases. Fixture
-markup and screenshots are ignored under `.tools/layout-fixtures/`.
+The browser config runs motion checks and 12 responsive cases. Review
+exported markup in `e2e/fixtures/layout/`. Playwright writes screenshots to
+each test's output directory under the ignored `test-results/` directory.
 
 `db:reset` and `test:e2e` could not run: Docker's `dockerDesktopLinuxEngine` pipe
 is absent. Start Docker Desktop and the approved local Supabase stack, then run

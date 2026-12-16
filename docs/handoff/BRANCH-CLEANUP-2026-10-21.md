@@ -55,7 +55,7 @@ The roadmap still records 141 done, three doing and eight human-owned todo tasks
 7. T-8.10: documented soft launch and owner acceptance.
 8. T-9.13: separate, later production-forecast activation after execution review and sufficient real data. This is not a prerequisite for launching the shop.
 
-See [progress.md](../../progress.md), [roadmap.md](../../roadmap.md) and the [launch checklist](../launch-checklist.md). Existing owner confirmations must be recorded as evidence rather than presumed missing implementation.
+See [progress.md](../project/progress.md), [roadmap.md](../../roadmap.md) and the [launch checklist](../launch-checklist.md). Existing owner confirmations must be recorded as evidence rather than presumed missing implementation.
 
 ## Recovery manifest
 
