@@ -172,6 +172,6 @@ flowchart TD
    - **Soft Notice:** Enter customer notice into `announcement_ar` in `/admin/settings` (Site Settings).
    - **Hard Downtime:** Enable Cloudflare Pages 503 Worker (`docs/runbooks/monitoring.md` Section 4.2).
 3. **Key Contacts:**
-   - **Lead Engineer / Anti-Gravity:** Escalation via project repository / communications.
+   - **Lead Engineer:** Escalation via project repository / communications.
    - **Supabase Support:** `https://supabase.com/dashboard/support/new`.
    - **Cloudflare Status:** `https://www.cloudflarestatus.com/`.

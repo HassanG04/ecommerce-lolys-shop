@@ -114,7 +114,7 @@ npm run test:e2e         # Full Playwright browser suite (requires local Supabas
 
 - **Store operations** · [Weekly checklist](docs/runbooks/weekly.md) · [Runbooks](docs/runbooks/README.md) · [Launch checklist](docs/launch-checklist.md)
 - **Security** · [Report a concern](SECURITY.md) · [Security model](docs/spec/security-model.md) · [Database contract](docs/spec/database-contract.md)
-- **Development** · [Contribution instructions](AGENTS.md) · [Roadmap](roadmap.md) · [Progress report](docs/project/progress.md)
+- **Development** · [Engineering commands](scripts/README.md) · [Roadmap](roadmap.md) · [Progress report](docs/project/progress.md)
 
 The owner reported real orders and successful hosted feature checks. Forecasting
 requires sufficient sales history, backtesting and owner approval.

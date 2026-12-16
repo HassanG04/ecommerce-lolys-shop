@@ -35,5 +35,3 @@ behavior is added by this contract.
 Database validation: isolated reset and 560 pgTAP assertions passed, including
 permission denial, bilingual coherence, bounded content, URL/image/reference
 validation, conflict preservation, audit evidence and private-payment isolation.
-The application verification result belongs in the shared progress log after the
-full gate run completes.

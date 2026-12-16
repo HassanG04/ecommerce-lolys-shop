@@ -4,7 +4,7 @@ Owner request: 2026-10-18. This extends `owner-experience-change.md` and the
 roadmap; it does not authorize production changes. Supabase plan: **Free**, as
 confirmed by the owner. Keep the owner-confirmed order/approval/payment/shipping,
 permissions and stock baseline; test affected regressions without reopening the
-whole baseline as unverified. Anti-Gravity's postal work remains separate.
+whole baseline as unverified.
 
 ## Current evidence
 
@@ -126,10 +126,6 @@ Statistical forecasts require readiness/backtest gates; an event reminder does
 not lift the production forecasting hold. Test duplicate generation, two admins,
 time boundaries, no-history behavior and unauthorized access.
 
-## Implementation boundary
+## Verification
 
-Update 2026-10-18: Docker is available and the owner has paused Anti-Gravity.
-The isolated lolys-db-integration stack can run reset/test/type generation.
-The persistent content editor and reminders above are **specified, not shipped**.
-No hosted CAPTCHA configuration, leaked-password protection, database acceptance,
-production forecast activation, main merge or deployment is claimed here.
+Verify the database changes on an isolated Supabase stack. See the [roadmap](../../roadmap.md) for task status. The owner controls hosted configuration and production activation.

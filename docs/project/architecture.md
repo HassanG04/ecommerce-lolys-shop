@@ -19,7 +19,7 @@
 | **Analytics Package** | Python 3.12 (`NumPy`, `pandas`, `SciPy`, `psycopg`, `pytest`, `Ruff`) via restricted TLS read-only PostgreSQL roles                                                                                    |
 | **Local Test Stack**  | Optional Docker + Supabase CLI isolated stack on ports `56321–56329` (never targets Supabase Cloud)                                                                                                    |
 
-Cloud hosting and Supabase Cloud remain strictly owner-controlled. Agents never mutate hosted dashboards, production databases, or deployment secrets.
+Cloud hosting and Supabase Cloud remain strictly owner-controlled. Only the owner may change hosted dashboards, production databases or deployment secrets.
 
 ---
 

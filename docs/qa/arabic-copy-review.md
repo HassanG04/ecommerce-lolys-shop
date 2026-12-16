@@ -9,7 +9,7 @@
 
 ## 1. Overview & Voice Guidelines (OD-017)
 
-Every user-facing Arabic string in `src/i18n/ar.json` and application components was systematically reviewed against the voice and style guidelines defined in `docs/spec/design-system.md` (Section 8) and `AGENTS.md`:
+Every user-facing Arabic string in `src/i18n/ar.json` and application components was systematically reviewed against the voice and style guidelines defined in `docs/spec/design-system.md` (Section 8):
 
 - **Tone & Style:** Friendly, short, warm Modern Standard Arabic (فصحى معاصرة مبسطة) with natural Egyptian retail warmth, avoiding stiff literal translations or colloquial slang that could read as impolite.
 - **Form of Address (OD-017):** Consistent neutral / masculine imperative default (e.g. "تسوّق", "أضف إلى السلة", "ادخل", "سجّل"), with clean tokenisation allowing future toggle to feminine form.

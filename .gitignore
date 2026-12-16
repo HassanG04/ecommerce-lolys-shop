@@ -15,3 +15,10 @@ analytics/.venv/
 .tools/
 /details.md
 ip/
+
+# Local assistant instructions and session records
+/AGENTS.md
+/CLAUDE.md
+/.agent-state/
+/HANDOVER_TO_*.md
+/CODEX-TO-ANTI-GRAVITY.md

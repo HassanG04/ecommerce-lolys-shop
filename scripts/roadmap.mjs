@@ -59,7 +59,8 @@ export function parseRoadmap(source) {
         )
           errors.push(`Line ${i + 1}: invalid metadata`)
         if (!statuses.includes(fields.status)) errors.push(`Line ${i + 1}: invalid status`)
-        if (!['agent', 'human'].includes(fields.owner)) errors.push(`Line ${i + 1}: invalid owner`)
+        if (!['engineering', 'human'].includes(fields.owner))
+          errors.push(`Line ${i + 1}: invalid owner`)
         if (!['S', 'M', 'L'].includes(fields.size)) errors.push(`Line ${i + 1}: invalid size`)
         if (Number(id.match(idPattern)[1]) !== phase) errors.push(`Line ${i + 1}: phase mismatch`)
         const needs =
@@ -145,7 +146,7 @@ export function nextTask(source) {
     .find(
       (task) =>
         task.status === 'todo' &&
-        task.owner === 'agent' &&
+        task.owner === 'engineering' &&
         task.needs.every((id) => complete(byId.get(id))),
     )
 }
@@ -182,13 +183,13 @@ export function run(args, source) {
     if (task) return { output: task.block.trimEnd() }
     const human = tasks.filter((t) => t.owner === 'human' && !complete(t)).map((t) => t.id)
     const waiting = tasks
-      .filter((t) => t.owner === 'agent' && !complete(t))
+      .filter((t) => t.owner === 'engineering' && !complete(t))
       .map(
         (t) =>
           `${t.id} (${t.status}; needs: ${t.needs.filter((need) => !complete(byId.get(need))).join(', ') || 'none'})`,
       )
     return {
-      output: `No runnable agent tasks.\nWaiting on human: ${human.join(', ') || 'none'}\nUnfinished agent tasks: ${waiting.join('; ') || 'none'}`,
+      output: `No runnable engineering tasks.\nWaiting on human: ${human.join(', ') || 'none'}\nUnfinished engineering tasks: ${waiting.join('; ') || 'none'}`,
     }
   }
   if (command === 'status') {

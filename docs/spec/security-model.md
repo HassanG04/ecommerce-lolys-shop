@@ -98,7 +98,7 @@ Each control has an ID that tasks and tests refer to.
 | SEC-21 | Privacy breach or legal exposure | Collect only what delivery needs; retention schedule; deletion procedure; Arabic privacy policy; analytics sees no personal data | T-7.11, T-9.01 | Review checklist |
 | SEC-22 | Errors that leak internals | Unified codes (`AREA-NNN`) with generic Arabic text; reference id for unexpected errors; details only in logs | T-1.10, T-2.08 | Test: raw English text never reaches the DOM |
 | SEC-23 | Bad or poisoned analytics | Analytics job has a read-only, no-personal-data role; outputs validated; cancelled and rejected orders excluded | T-9.01 to T-9.08 | pytest and role tests |
-| SEC-24 | AI agent mistakes or prompt injection through repo content | Ask-first list, CODEOWNERS on sensitive paths, human merges, no production access, owner-run Claude Security scans | T-0.12, T-7.09 | PR review |
+| SEC-24 | AI agent mistakes or prompt injection through repo content | Owner approval for sensitive changes, CODEOWNERS on sensitive paths, human merges, no production access, owner-run Claude Security scans | T-0.12, T-7.09 | PR review |
 
 ---
 
@@ -223,7 +223,7 @@ Rules: never print or paste secrets into chats, issues or PRs; secret scanning s
 
 ## 12. Claude Security scans (owner-run, in Claude Code)
 
-The Claude Security skill is built for Claude Code and needs its workflow tool, so it cannot run in this chat. Use it from the repository:
+The owner runs these scans from the repository in Claude Code.
 
 - **Scan changes** on every PR that touches `supabase/migrations/**`, `src/features/auth/**`, `src/features/admin/**`, payments, or `.github/workflows/**`.
 - **Scan codebase** (medium effort) before launch and after any large refactor.

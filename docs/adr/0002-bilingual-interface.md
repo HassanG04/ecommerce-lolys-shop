@@ -3,7 +3,7 @@
 Status: accepted under OD-003, recorded by Anti-Gravity on 2026-10-10.
 
 The owner's request for device-based Arabic/English selection and a manual
-switch is recorded in the incoming handover. This supersedes D-10's English
+switch is recorded in [OD-003](owner-decisions.md#od-003--bilingual-support-aren). This supersedes D-10's English
 exclusion; Arabic remains the primary copy and brand reference.
 
 Retain the incoming `app-lang` preference: valid saved `ar`/`en` wins; otherwise
