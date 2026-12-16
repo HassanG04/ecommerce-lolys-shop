@@ -4,13 +4,7 @@
 *.jpg binary
 *.woff2 binary
 # Preserve supplied reference inputs exactly.
-accessories_store_schema.sql -text
-database-contract.md -text
-design-system.md -text
-error-codes.md -text
-security-model.md -text
-analytics-plan.md -text
+docs/archive/originals/* -text
 docs/spec/*.md -text
 docs/db/initial-sql/*.sql -text
-frontend-demo/* -text
 docs/design/demo/* -text

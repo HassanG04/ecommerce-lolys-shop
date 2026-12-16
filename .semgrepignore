@@ -1,5 +1,4 @@
 docs/
-frontend-demo/
 supabase/
 scripts/
 perf/
@@ -8,6 +7,5 @@ dist/
 coverage/
 test-results/
 .tools/
-setup_remote_supabase.sql
 *.sql
 

@@ -21,13 +21,13 @@ for (const lang of ['ar', 'en'])
     for (const width of [320, 360, 1280]) {
       test(`${lang}/${theme}/${width}: header remains reachable, switch stays inside track, social menu fits`, async ({
         page,
-      }) => {
+      }, testInfo) => {
         await page.route('**/*', (route) => route.abort())
         await page.setViewportSize({ width, height: 800 })
         await page.emulateMedia({ reducedMotion: 'reduce' })
         const load = async (name: string) =>
           page.setContent(
-            `<html lang="${lang}" dir="${lang === 'ar' ? 'rtl' : 'ltr'}" data-theme="${theme}"><head><style>${css}</style></head><body>${await readFile(`.tools/layout-fixtures/${lang}-${name}.html`, 'utf8')}</body></html>`,
+            `<html lang="${lang}" dir="${lang === 'ar' ? 'rtl' : 'ltr'}" data-theme="${theme}"><head><style>${css}</style></head><body>${await readFile(`e2e/fixtures/layout/${lang}-${name}.html`, 'utf8')}</body></html>`,
           )
         await load('admin')
         const header = page.locator('.admin-header')
@@ -74,7 +74,7 @@ for (const lang of ['ar', 'en'])
           expect((await box(sw)).height).toBeGreaterThanOrEqual(44)
         }
         await page.screenshot({
-          path: `.tools/layout-fixtures/admin-${lang}-${theme}-${width}.png`,
+          path: testInfo.outputPath('admin.png'),
         })
         if (width === 1280) {
           const originalWidth = (await box(page.locator('#admin-main'))).width
@@ -105,6 +105,6 @@ for (const lang of ['ar', 'en'])
             else expect((await box(link.locator('span'))).width).toBeGreaterThan(20)
           }
         }
-        await page.screenshot({ path: `.tools/layout-fixtures/${lang}-${theme}-${width}.png` })
+        await page.screenshot({ path: testInfo.outputPath('store.png') })
       })
     }

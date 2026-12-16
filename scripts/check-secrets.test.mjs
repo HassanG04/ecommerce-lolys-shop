@@ -44,6 +44,7 @@ test('only literal privilege revocations may name the privileged role in migrati
   const file = 'supabase/migrations/20261012043500_audit_log.sql'
   const revoke = `revoke all on function public.audit_event(text, text, text, jsonb, jsonb) from public, anon, authenticated, ${role};`
   assert.deepEqual(inspectText(revoke, file), [])
+  assert.deepEqual(inspectText(revoke, 'setup_remote_supabase.sql'), ['PRIVILEGED_ROLE'])
   for (const object of ['table public.audit_log', 'sequence public.audit_log_id_seq']) {
     assert.deepEqual(
       inspectText(`revoke all on ${object} from public, anon, authenticated, ${role};`, file),

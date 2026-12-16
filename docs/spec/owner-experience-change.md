@@ -89,7 +89,7 @@ badges and hover/focus enlargement with visible section entry. T-5.13e adds admi
 sidebar/drawer entry and exit, inner-page transitions, localized loading skeletons
 and persistent-header behavior. These visual slices can proceed without Docker.
 The persistent editor, postal code, notifications, suggestions and photos remain
-separate unfinished data-backed tasks. See `HANDOVER_TO_ANTI_GRAVITY.md` for the
+separate unfinished data-backed tasks. See the [historical handover](../handoff/HANDOVER_TO_ANTI_GRAVITY.md) for the
 full ledger and exact acceptance criteria; no requirement is satisfied merely by
 an unused component, a CSS class or a mocked test.
 

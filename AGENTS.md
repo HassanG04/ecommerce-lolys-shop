@@ -1,9 +1,10 @@
 # Agent instructions: Lolys' Accessories & Home
 
 `roadmap.md` is the source of truth for scope, order and status. Read sections
-0 and 1 first, the current task, and its referenced `docs/spec/` files. The
-original root documents and Word plan are preserved; v1.1 supersedes the older
-Word plan where explicitly stated in the specifications.
+0 and 1 first, the current task, and its referenced `docs/spec/` files.
+[Documentation](docs/README.md) links to the supplied plan, original inputs
+and historical handoffs. The specifications supersede the older Word plan
+where explicitly stated.
 
 ## Start each session
 

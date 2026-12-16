@@ -1,7 +1,7 @@
 # Anti-Gravity: continue the complete owner experience request
 
 Updated 2026-10-17. The earlier brief is superseded and preserved in Git history.
-Read [the latest owner corrections](docs/handoff/OWNER-FOLLOWUP-2026-10-17.md)
+Read [the latest owner corrections](OWNER-FOLLOWUP-2026-10-17.md)
 FIRST. They supersede the old right-in-both-languages and OS-always-wins motion
 directions. Preserve your completed homepage/admin-motion commits.
 Latest owner correction: postal code must be required and database NOT NULL,
