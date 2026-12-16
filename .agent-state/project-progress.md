@@ -6,11 +6,13 @@ Completed: Consolidated identical inputs, archived distinct originals and handov
 
 Files changed: README, documentation index and guides, historical inputs, test fixtures, scanner and test, tooling configuration, roadmap and this log. Production code and migrations are unchanged.
 
-Tests executed: All 48 Chromium motion and layout tests passed. Verified 161 local documentation links, checked preserved file contents against `f7fd652` and validated all 157 roadmap tasks. See the cleanup PR for the full verification results.
+Tests executed: All 48 Chromium motion and layout tests passed. Verified 161 local documentation links, checked preserved file contents against `f7fd652` and validated all 157 roadmap tasks. On `36a0728`, local verification passed on retry (930 application tests and 213 tooling tests). The shared Semgrep setup passed simulated normal download, clean retry and double-failure checks.
 
 Problems found: The previous root included divergent spec drafts, duplicate files and obsolete database setup instructions. The migration directory is protected, so its placeholder remains.
 
-Next action: Review the cleanup PR against main. Keep dependency updates separate.
+Follow-up: Both hosted scanner jobs failed before the scan on Docker Hub authentication and throttling. Deduplicated the setup in `scripts/prepare-semgrep.sh` for `.github/workflows/ci.yml` and `.github/workflows/sast.yml`. Retry the same pinned public digest with an empty Docker client configuration and require a local image when running the scanner.
+
+Next action: Check the latest hosted scans on [PR #78](https://github.com/HassanG04/ecommerce-lolys-shop/pull/78) before owner review. Keep dependency updates separate.
 
 ## Codex — Consolidation follow-up — 2026-12-16
 
