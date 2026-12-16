@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-labelledby="title desc">
+  <title id="title">Lolys' Accessories &amp; Home — Demand Forecasting &amp; Inventory Analytics Pipeline</title>
+  <desc id="desc">Five-stage pipeline diagram of the deterministic Python 3.12 analytics system: privacy-safe aggregate extraction over TLS, readiness and data hygiene gates, Egypt and Hijri calendar feature engineering, rolling-origin deterministic model tournament across baselines, statistical, intermittent and gated GBM families, and admin dashboard outputs, bounded by strict no-LLM and manual owner activation governance.</desc>
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+    <filter id="card-shadow" x="-4%" y="-6%" width="108%" height="116%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#5A3322" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrow-cocoa" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#5A3322"/>
+    </marker>
+    <marker id="arrow-rose" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B24C68"/>
+    </marker>
+    <linearGradient id="canvas-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FBF1E8"/>
+      <stop offset="100%" stop-color="#F6E6DC"/>
+    </linearGradient>
+    <linearGradient id="blush-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCE9EC"/>
+      <stop offset="100%" stop-color="#F8DCE2"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Brand Canvas -->
+  <rect x="10" y="10" width="1180" height="620" rx="24" fill="url(#canvas-grad)" stroke="#E6C8B3" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="44" y="48" class="sans" font-size="23" font-weight="700" fill="#5A3322">Demand Forecasting &amp; Inventory Analytics Pipeline</text>
+  <text x="44" y="72" class="sans" font-size="13" fill="#7B5444">Deterministic Python 3.12  ·  Privacy-Safe Aggregate Data  ·  Rolling-Origin Backtests  ·  Owner-Gated (T-9.13)</text>
+
+  <!-- Brand Badge -->
+  <rect x="936" y="28" width="220" height="42" rx="21" fill="url(#blush-grad)" stroke="#E8A0B2" stroke-width="1.5"/>
+  <path d="M960 41 L962.2 46.8 L968 49 L962.2 51.2 L960 57 L957.8 51.2 L952 49 L957.8 46.8 Z" fill="#D4AE7D"/>
+  <text x="977" y="54" class="sans" font-size="12.5" font-weight="700" fill="#5A3322">Lolys' Accessories &amp; Home</text>
+
+  <!-- Ribbon Divider -->
+  <line x1="44" y1="92" x2="578" y2="92" stroke="#E6C8B3" stroke-width="1.5"/>
+  <path d="M588 92 C591 86, 597 86, 600 92 C603 86, 609 86, 612 92 C609 98, 603 98, 600 92 C597 98, 591 98, 588 92 Z" fill="#F4C6D0" stroke="#E8A0B2" stroke-width="1.2"/>
+  <line x1="622" y1="92" x2="1156" y2="92" stroke="#E6C8B3" stroke-width="1.5"/>
+
+  <!-- ==================== STAGE 1: EXTRACT ==================== -->
+  <rect x="44" y="114" width="186" height="370" rx="18" fill="#FFFAF5" stroke="#E6C8B3" stroke-width="1.5" filter="url(#card-shadow)"/>
+  <rect x="58" y="128" width="158" height="24" rx="12" fill="#5A3322"/>
+  <text x="137" y="144" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#FFFAF5">1 · AGGREGATE EXTRACT</text>
+
+  <text x="60" y="176" class="sans" font-size="13.5" font-weight="700" fill="#5A3322">Supabase TLS Read</text>
+  <text x="60" y="196" class="mono" font-size="10" fill="#7B5444">db.py · psycopg</text>
+
+  <rect x="58" y="210" width="158" height="126" rx="12" fill="#FBF1E8" stroke="#E6C8B3" stroke-width="1"/>
+  <text x="69" y="230" class="sans" font-size="11" font-weight="700" fill="#2A7352">Included Signals</text>
+  <text x="69" y="249" class="sans" font-size="11" fill="#3B2118">• Dated order quantities</text>
+  <text x="69" y="266" class="sans" font-size="11" fill="#3B2118">• Actual purchase prices</text>
+  <text x="69" y="283" class="sans" font-size="11" fill="#3B2118">• Categories &amp; discounts</text>
+  <text x="69" y="300" class="sans" font-size="11" fill="#3B2118">• Inventory levels</text>
+  <text x="69" y="317" class="sans" font-size="11" fill="#3B2118">• Synthetic mode (test)</text>
+
+  <rect x="58" y="348" width="158" height="120" rx="12" fill="#FCEAE8" stroke="#E8A8A4" stroke-width="1.2"/>
+  <text x="69" y="368" class="sans" font-size="11" font-weight="700" fill="#B3261E">Strictly Excluded PII</text>
+  <text x="69" y="388" class="sans" font-size="11" fill="#3B2118">✕ Customer names</text>
+  <text x="69" y="406" class="sans" font-size="11" fill="#3B2118">✕ Phone numbers</text>
+  <text x="69" y="424" class="sans" font-size="11" fill="#3B2118">✕ Emails &amp; addresses</text>
+  <text x="69" y="446" class="sans" font-size="10" font-weight="600" fill="#7B5444">Restricted DB role only</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="230" y1="298" x2="250" y2="298" stroke="#5A3322" stroke-width="2" marker-end="url(#arrow-cocoa)"/>
+
+  <!-- ==================== STAGE 2: READINESS & GATES ==================== -->
+  <rect x="254" y="114" width="192" height="370" rx="18" fill="#FFFAF5" stroke="#E6C8B3" stroke-width="1.5" filter="url(#card-shadow)"/>
+  <rect x="268" y="128" width="164" height="24" rx="12" fill="#5A3322"/>
+  <text x="350" y="144" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#FFFAF5">2 · READINESS GATES</text>
+
+  <text x="270" y="176" class="sans" font-size="13.5" font-weight="700" fill="#5A3322">Data Sufficiency</text>
+  <text x="270" y="196" class="mono" font-size="10" fill="#7B5444">config.toml · config.py</text>
+
+  <rect x="268" y="210" width="164" height="126" rx="12" fill="#FDF3DE" stroke="#E8C984" stroke-width="1.2"/>
+  <text x="279" y="230" class="sans" font-size="11" font-weight="700" fill="#8A5A00">Minimum Thresholds</text>
+  <text x="279" y="250" class="sans" font-size="11" fill="#3B2118">• CSV / Base Export:</text>
+  <text x="279" y="266" class="mono" font-size="10.5" font-weight="700" fill="#5A3322">  &gt;= 56 days · 30 orders</text>
+  <text x="279" y="288" class="sans" font-size="11" fill="#3B2118">• Optional GBM Model:</text>
+  <text x="279" y="304" class="mono" font-size="10.5" font-weight="700" fill="#B24C68">  &gt;= 180 days · 30 SKUs</text>
+  <text x="279" y="324" class="sans" font-size="10" fill="#7B5444">  (Disabled by default)</text>
+
+  <rect x="268" y="348" width="164" height="120" rx="12" fill="#FBF1E8" stroke="#E6C8B3" stroke-width="1"/>
+  <text x="279" y="368" class="sans" font-size="11" font-weight="700" fill="#5A3322">Data Hygiene Policy</text>
+  <text x="279" y="388" class="sans" font-size="11" fill="#3B2118">• Qualifying order filter</text>
+  <text x="279" y="406" class="sans" font-size="11" fill="#3B2118">• Stock-out awareness</text>
+  <text x="279" y="424" class="sans" font-size="11" fill="#3B2118">• Promo &amp; outlier rules</text>
+  <text x="279" y="446" class="sans" font-size="10" font-weight="600" fill="#8A5A00">Clean "not enough data"</text>
+  <text x="279" y="459" class="sans" font-size="10" fill="#7B5444">UI state before gate</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="446" y1="298" x2="466" y2="298" stroke="#5A3322" stroke-width="2" marker-end="url(#arrow-cocoa)"/>
+
+  <!-- ==================== STAGE 3: FEATURES & CALENDAR ==================== -->
+  <rect x="470" y="114" width="194" height="370" rx="18" fill="#FFFAF5" stroke="#E6C8B3" stroke-width="1.5" filter="url(#card-shadow)"/>
+  <rect x="484" y="128" width="166" height="24" rx="12" fill="#5A3322"/>
+  <text x="567" y="144" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#FFFAF5">3 · FEATURES &amp; CALENDAR</text>
+
+  <text x="486" y="176" class="sans" font-size="13.5" font-weight="700" fill="#5A3322">Egypt Retail Context</text>
+  <text x="486" y="196" class="mono" font-size="10" fill="#7B5444">calendar.py · features.py</text>
+
+  <rect x="484" y="210" width="166" height="148" rx="12" fill="url(#blush-grad)" stroke="#E8A0B2" stroke-width="1.2"/>
+  <text x="495" y="230" class="sans" font-size="11" font-weight="700" fill="#5A3322">Cairo &amp; Hijri Events</text>
+  <text x="495" y="250" class="sans" font-size="11" fill="#3B2118">• Africa/Cairo date grid</text>
+  <text x="495" y="268" class="sans" font-size="11" fill="#3B2118">• Egyptian weekend flags</text>
+  <text x="495" y="286" class="sans" font-size="11" fill="#3B2118">• Ramadan, Eid, Mother's</text>
+  <text x="495" y="302" class="sans" font-size="11" fill="#3B2118">  Day, Valentine &amp; Seasons</text>
+  <text x="495" y="324" class="sans" font-size="10" font-weight="600" fill="#B24C68">• Dar al-Ifta Hijri date</text>
+  <text x="495" y="338" class="sans" font-size="10" fill="#7B5444">  uncertainty markers</text>
+
+  <rect x="484" y="370" width="166" height="98" rx="12" fill="#FBF1E8" stroke="#E6C8B3" stroke-width="1"/>
+  <text x="495" y="390" class="sans" font-size="11" font-weight="700" fill="#5A3322">Zero Leakage Rule</text>
+  <text x="495" y="410" class="sans" font-size="10.5" fill="#3B2118">• Wishlist counts are</text>
+  <text x="495" y="425" class="sans" font-size="10.5" fill="#3B2118">  point-in-time snapshots</text>
+  <text x="495" y="445" class="sans" font-size="10.5" font-weight="600" fill="#B24C68">• Shown separately, never</text>
+  <text x="495" y="459" class="sans" font-size="10.5" fill="#7B5444">  leaked into past folds</text>
+
+  <!-- Arrow 3 -> 4 -->
+  <line x1="664" y1="298" x2="684" y2="298" stroke="#B24C68" stroke-width="2" marker-end="url(#arrow-rose)"/>
+
+  <!-- ==================== STAGE 4: MODEL TOURNAMENT ==================== -->
+  <rect x="688" y="114" width="246" height="370" rx="18" fill="#FFFAF5" stroke="#B24C68" stroke-width="1.8" filter="url(#card-shadow)"/>
+  <rect x="702" y="128" width="218" height="24" rx="12" fill="#B24C68"/>
+  <text x="811" y="144" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#FFFAF5">4 · DETERMINISTIC TOURNAMENT</text>
+
+  <text x="704" y="176" class="sans" font-size="13.5" font-weight="700" fill="#5A3322">Candidate Model Families</text>
+  <text x="704" y="196" class="mono" font-size="10" fill="#7B5444">models/ · backtest.py · select.py</text>
+
+  <rect x="702" y="208" width="218" height="34" rx="9" fill="#FBF1E8" stroke="#E6C8B3" stroke-width="1"/>
+  <text x="714" y="229" class="sans" font-size="11" fill="#3B2118"><tspan font-weight="700" fill="#5A3322">Baselines:</tspan> Seasonal-Naive · Moving Avg</text>
+
+  <rect x="702" y="248" width="218" height="34" rx="9" fill="#FBF1E8" stroke="#E6C8B3" stroke-width="1"/>
+  <text x="714" y="269" class="sans" font-size="11" fill="#3B2118"><tspan font-weight="700" fill="#5A3322">Statistical:</tspan> AutoETS · AutoTheta-style</text>
+
+  <rect x="702" y="288" width="218" height="34" rx="9" fill="url(#blush-grad)" stroke="#E8A0B2" stroke-width="1"/>
+  <text x="714" y="309" class="sans" font-size="11" fill="#3B2118"><tspan font-weight="700" fill="#B24C68">Intermittent:</tspan> Croston SBA · TSB · ADIDA</text>
+
+  <rect x="702" y="328" width="218" height="34" rx="9" fill="#FDF3DE" stroke="#E8C984" stroke-width="1"/>
+  <text x="714" y="349" class="sans" font-size="11" fill="#3B2118"><tspan font-weight="700" fill="#8A5A00">Optional GBM:</tspan> Gated (Off by Default)</text>
+
+  <rect x="702" y="374" width="218" height="94" rx="12" fill="#E8F5EE" stroke="#A6D4BE" stroke-width="1.2"/>
+  <text x="714" y="394" class="sans" font-size="11" font-weight="700" fill="#2A7352">Rolling-Origin Backtest</text>
+  <text x="714" y="413" class="sans" font-size="10.5" fill="#3B2118">• WAPE · MASE · Pinball · Bias</text>
+  <text x="714" y="430" class="sans" font-size="10.5" fill="#3B2118">• Interval coverage checks</text>
+  <text x="714" y="447" class="sans" font-size="10.5" font-weight="600" fill="#2A7352">• Auto baseline fallback &amp;</text>
+  <text x="714" y="460" class="sans" font-size="10.5" fill="#3B2118">  finite non-negative bounds</text>
+
+  <!-- Arrow 4 -> 5 -->
+  <line x1="934" y1="298" x2="954" y2="298" stroke="#5A3322" stroke-width="2" marker-end="url(#arrow-cocoa)"/>
+
+  <!-- ==================== STAGE 5: ADMIN OUTPUTS ==================== -->
+  <rect x="958" y="114" width="198" height="370" rx="18" fill="#FFFAF5" stroke="#2A7352" stroke-width="1.6" filter="url(#card-shadow)"/>
+  <rect x="972" y="128" width="170" height="24" rx="12" fill="#2A7352"/>
+  <text x="1057" y="144" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#FFFAF5">5 · ADMIN OUTPUTS</text>
+
+  <text x="974" y="176" class="sans" font-size="13.5" font-weight="700" fill="#2A7352">Decision Support</text>
+  <text x="974" y="196" class="mono" font-size="10" fill="#7B5444">Recharts · AAL2 Admin</text>
+
+  <rect x="972" y="210" width="170" height="72" rx="11" fill="#E8F5EE" stroke="#A6D4BE" stroke-width="1"/>
+  <text x="983" y="230" class="sans" font-size="11.5" font-weight="700" fill="#2A7352">28-Day Daily Forecast</text>
+  <text x="983" y="248" class="sans" font-size="10.5" fill="#3B2118">Shop &amp; category units +</text>
+  <text x="983" y="264" class="sans" font-size="10.5" fill="#3B2118">historical-avg revenue</text>
+
+  <rect x="972" y="292" width="170" height="68" rx="11" fill="#FBF1E8" stroke="#E6C8B3" stroke-width="1"/>
+  <text x="983" y="312" class="sans" font-size="11.5" font-weight="700" fill="#5A3322">8-Week Reorder View</text>
+  <text x="983" y="330" class="sans" font-size="10.5" fill="#3B2118">Weekly SKU demand &amp;</text>
+  <text x="983" y="346" class="sans" font-size="10.5" fill="#3B2118">reorder CSV export</text>
+
+  <rect x="972" y="370" width="170" height="98" rx="11" fill="url(#blush-grad)" stroke="#E8A0B2" stroke-width="1"/>
+  <text x="983" y="390" class="sans" font-size="11.5" font-weight="700" fill="#5A3322">Insights &amp; Reminders</text>
+  <text x="983" y="409" class="sans" font-size="10.5" fill="#3B2118">• RFM · Cohorts · Basket</text>
+  <text x="983" y="426" class="sans" font-size="10.5" fill="#3B2118">• Wishlist demand table</text>
+  <text x="983" y="443" class="sans" font-size="10.5" fill="#3B2118">• Occasion reminders</text>
+  <text x="983" y="459" class="sans" font-size="10" font-weight="600" fill="#B24C68">  (Advisory only)</text>
+
+  <!-- ==================== GOVERNANCE & AI BOUNDARY FOOTER ==================== -->
+  <rect x="44" y="504" width="1112" height="104" rx="16" fill="#2A1D19" stroke="#4A342C" stroke-width="1.5" filter="url(#card-shadow)"/>
+  <text x="64" y="529" class="sans" font-size="11" font-weight="700" fill="#F0A9BA" letter-spacing="0.8">FORECASTING &amp; AI GOVERNANCE BOUNDARIES</text>
+
+  <rect x="64" y="544" width="254" height="48" rx="11" fill="#35251F" stroke="#4A342C" stroke-width="1"/>
+  <text x="191" y="564" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#F6E9DF">Zero LLM / GenAI Forecasts</text>
+  <text x="191" y="581" text-anchor="middle" class="sans" font-size="10.5" fill="#C9B0A2">100% deterministic Python math</text>
+
+  <rect x="334" y="544" width="254" height="48" rx="11" fill="#35251F" stroke="#4A342C" stroke-width="1"/>
+  <text x="461" y="564" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#F6E9DF">No Automated Price Changes</text>
+  <text x="461" y="581" text-anchor="middle" class="sans" font-size="10.5" fill="#C9B0A2">Owner sets all prices &amp; stock</text>
+
+  <rect x="604" y="544" width="254" height="48" rx="11" fill="#35251F" stroke="#4A342C" stroke-width="1"/>
+  <text x="731" y="564" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#F6E9DF">Synthetic != Live Accuracy</text>
+  <text x="731" y="581" text-anchor="middle" class="sans" font-size="10.5" fill="#C9B0A2">Tests verify code, not store demand</text>
+
+  <rect x="874" y="544" width="262" height="48" rx="11" fill="#35251F" stroke="#F0A9BA" stroke-width="1.2"/>
+  <text x="1005" y="564" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#F0A9BA">Manual Trigger · Owner Gate</text>
+  <text x="1005" y="581" text-anchor="middle" class="sans" font-size="10.5" fill="#F6E9DF">On hold pending T-9.13 approval</text>
+</svg>
