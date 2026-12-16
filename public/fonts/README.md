@@ -17,8 +17,7 @@ the [Cairo](https://github.com/google/fonts/tree/main/ofl/cairo) and
 Keep these license files with the assets when redistributing them.
 
 No fonts are fetched from Google by the application at runtime. Tests validate
-the WOFF2 signatures and the local stylesheet paths. The original downloader
-is checkpointed with Anti-Gravity's handover; it is not part of the build.
+the WOFF2 signatures and the local stylesheet paths.
 
 ## Mobile delivery
 

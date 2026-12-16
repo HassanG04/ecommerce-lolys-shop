@@ -8,7 +8,7 @@ tests use the built-in Node test runner (`npm run test:tooling`).
 `done` requires finished dependencies; `blocked` requires an exact task mention
 in an Appendix G table row. `skip` additionally requires a row with the task ID,
 `Owner` in the Who column and `Approved skip: <reason>` in the summary. Record
-only actual owner decisions; an agent must not invent this authorization.
+only actual owner decisions.
 
 The parser accepts suffix task IDs (`T-0.02b`) for the split-work rule, ignores
 fenced examples, preserves line endings during status changes, and reports
@@ -33,3 +33,7 @@ CI. Keep preview translations in development-only imports when adding locales.
 licenses, lifecycle script allowlists in `package-lock.json`, and SHA-pinned
 GitHub Actions in `.github/workflows/`. Its companion `audit:signatures` verifies
 cryptographic signatures of all packages against the npm registry.
+
+## Responsive navigation fixtures
+
+Set `EXPORT_UI_FIXTURES=1` for `npx vitest run src/components/layout/responsive-navigation.test.tsx` to generate the offline pages in `e2e/fixtures/layout/`. Run `npm run build` and then `npx playwright test --config playwright.motion.config.ts`. Inspect screenshots in `test-results/`.

@@ -7,7 +7,12 @@ import { spawnSync } from 'node:child_process'
 import { test } from 'node:test'
 import { parseRoadmap, nextTask, setStatus, run } from './roadmap.mjs'
 
-const block = (id, status = 'todo', needs = 'none', owner = 'agent') => `#### ${id}: مهمة عربية
+const block = (
+  id,
+  status = 'todo',
+  needs = 'none',
+  owner = 'engineering',
+) => `#### ${id}: مهمة عربية
 \`status: ${status}\` \`owner: ${owner}\` \`needs: ${needs}\` \`size: S\`
 - **Do:** Build it.
 - **Done when:** Verified.

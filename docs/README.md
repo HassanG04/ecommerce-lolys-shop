@@ -14,13 +14,18 @@ For a local installation, follow the [development guide](runbooks/local-dev.md).
 
 ## Project history
 
-The [progress report](project/progress.md) and [handoffs](handoff/) record work
-at specific dates. Use the [roadmap](../roadmap.md) for task status.
+See the [progress report](project/progress.md) for a dated overview and the
+[roadmap](../roadmap.md) for task status.
+
+- [Owner decisions](adr/owner-decisions.md)
+- [Storefront content specification](spec/storefront-content.md)
+- [Hosted schema inventory, October 26](db/hosted-inventory-2026-10-26.md)
+- [Hosted feature status, October 29](db/hosted-features-2026-10-29.md)
 
 The [original plan](Accessories_Store_Project_Plan.docx), [design demo](design/demo/),
 [brand artwork](design/brand/), [earlier specification drafts and combined SQL](archive/originals/)
 and [split SQL reference](db/initial-sql/) preserve the supplied materials.
-The original analytics and security documents match their copies in [spec](spec/).
+The maintained analytics plan and security model live in [spec](spec/).
 
 **Do not run the archived SQL against a live shop.** Use the
 [migration history](../supabase/migrations/) and the [database deployment guide](runbooks/deploy-db.md).

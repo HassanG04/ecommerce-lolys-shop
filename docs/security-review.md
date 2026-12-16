@@ -181,9 +181,9 @@ A comprehensive pre-launch security review was conducted for the **Lolys' Access
 
 ### SEC-24: AI Agent Misconfiguration & Prompt Injection
 
-- **Control:** Mandatory human review on security-sensitive paths (`.github/CODEOWNERS`). Strict operational instructions in `AGENTS.md`. No direct production merges or database modifications by autonomous agents.
-- **Implementation:** `AGENTS.md`, `.github/CODEOWNERS`.
-- **Evidence:** Agent workflow boundary adherence.
+- **Control:** Mandatory human review on security-sensitive paths (`.github/CODEOWNERS`). Only the owner may approve production merges or database changes.
+- **Implementation:** [Code owners](../.github/CODEOWNERS) and [security review requirements](spec/security-model.md).
+- **Review evidence:** Check the owner approval on each sensitive pull request.
 
 ---
 

@@ -295,5 +295,5 @@ Suggested tags: `#React` `#TypeScript` `#Supabase` `#CloudflarePages`
 - [Security model](../spec/security-model.md)
 - [Analytics plan](../spec/analytics-plan.md)
 - [Hosted feature installation guide](../runbooks/hosted-features-2026-10-29.md)
-- [Hosted feature status](../handoff/HOSTED-FEATURE-STATUS-2026-10-29.md)
+- [Hosted feature status](../db/hosted-features-2026-10-29.md)
 - [Launch checklist](../launch-checklist.md)

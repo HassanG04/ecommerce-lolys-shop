@@ -58,7 +58,7 @@ Playwright/axe and local pgTAP for database/E2E tasks; Python 3.12 and the pinne
 analytics libraries for Phase 9. Record real installed versions as each task
 installs them. Do not invent future versions.
 
-T-0.07 uses the documented Tailwind integration only. Anti-Gravity's additional
+T-0.07 uses the documented Tailwind integration only. Additional
 UI-kit utility/icon dependencies are deferred with T-0.08 for review. All direct
 dependencies in this branch have exact pins. Arabic theme copy starts in
 `src/i18n/ar.json`; T-2.03 will install the full translation runtime.

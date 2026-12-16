@@ -17,7 +17,7 @@ Commands and results, including unavailable external checks:
 - [ ] Tests updated (pgTAP and regenerated types for database changes)
 - [ ] No secrets, environment values or stray console logging
 - [ ] UI: Arabic RTL, both themes, 360px and 1280px; LTR sample checked
-- [ ] Roadmap, shared progress and relevant documentation updated
+- [ ] Roadmap and relevant documentation updated
 
 ## Security note
 
