@@ -27,7 +27,6 @@
   <a href="roadmap.md">Roadmap</a> ·
   <a href="progress.md">Progress Report</a> ·
   <a href="Finale.md">Project Portfolio</a> ·
-  <a href="details.md">Interview Study Guide</a> ·
   <a href="docs/spec/design-system.md">Design System</a> ·
   <a href="docs/spec/security-model.md">Security Model</a> ·
   <a href="docs/launch-checklist.md">Launch Checklist</a>

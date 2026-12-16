@@ -1,3 +1,17 @@
+## Codex — Consolidation follow-up — 2026-12-16
+
+Current task: Finalize [PR #72](https://github.com/HassanG04/ecommerce-lolys-shop/pull/72) and retire superseded GitHub branches.
+
+Completed: Rechecked all original remote backups and archived the new #73 tip. Its TypeScript ESLint and minimatch updates are already present. Let Vite split query helpers by usage. Kept the local interview guide out of the proposed main tree.
+
+Files changed: `vite.config.ts`, `README.md`, tracking of `details.md`, the repository finalization handoff and this log.
+
+Tests executed: The initial combined GitHub run passed eight of nine jobs. Local production build and bundle check passed after the fix at 199,869 of 200,000 compressed bytes. Compared the changed dependency entries from #73 with the consolidated lockfile.
+
+Problems found: The first GitHub build exceeded the budget by 57 bytes. The initial PR and a backup tag already included the locally excluded study guide. GitHub requires an approving review before merge.
+
+Next action: Check the latest CI and review on #72, close superseded PRs and retire only branches whose tips match verified backups. Preserve main protection and owner-controlled tasks.
+
 ## Codex — Repository finalization — 2026-12-11
 
 Current task: Owner-authorized GitHub consolidation on `agent/T-8.11-repository-finalization` from cleaned documentation commit `11f63b8` and main `5457fc9`.

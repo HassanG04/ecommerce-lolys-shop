@@ -35,9 +35,11 @@ Ahead/behind is measured against the starting main, before consolidation.
 | `dependabot/pip/analytics/pandas-gte-2.2.0-and-lt-4.0.0` | `b9fcc96` | 1 / 2          | [#48](https://github.com/HassanG04/ecommerce-lolys-shop/pull/48) | Integrate and validate on the consolidation branch, then retire source branch.                                                                          |
 | `main`                                                   | `5457fc9` | 0 / 0          | None                                                             | Keep default branch                                                                                                                                     |
 
-The CSV UI branch contains the CSV database branch. Local interview guide `eefeda7` and README cleanup `11f63b8` are also integrated. Older local implementation branches retain backup tags; their fixes are superseded by squash-merged main repairs.
+The CSV UI branch contains the CSV database branch. The README cleanup is included. The interview guide is excluded from the proposed main tree, although the initial consolidation history and a backup tag contain it. Older local implementation branches retain backup tags. Their fixes are superseded by squash-merged main repairs.
 
 ## Conflict resolution and compatibility
+
+Follow-up on December 16: PR #73 (`4b6a9b8`) was opened after the inventory. Its TypeScript ESLint and minimatch updates are already in the consolidated lockfile. Its remote tip has a separate backup tag under the same prefix.
 
 - Preserve both work-log/progress entries. Keep task statuses and human-owned decisions unchanged.
 - Merge the October 26 schema-permission migration before the October 29 CSV migration. Neither rewrites a merged migration.
@@ -50,7 +52,7 @@ The CSV UI branch contains the CSV database branch. Local interview guide `eefed
 
 ## Verification
 
-Consolidated local and GitHub checks are pending. Individual branch CI is historical evidence only. The finalization PR must pass the combined checks before merging.
+[The initial combined run](https://github.com/HassanG04/ecommerce-lolys-shop/actions/runs/48827363150) passed eight of nine CI jobs on `14c11bc`. The initial JavaScript download measured 200,057 compressed bytes against a 200,000-byte limit. Letting Vite split query helpers by usage reduced the local build to 199,869 bytes across three initial chunks. The budget is unchanged.
 
 ## GitHub controls
 
@@ -60,6 +62,6 @@ Main uses ruleset 25090411: prevent deletion/force pushes; require a PR, resolve
 
 Recover a branch with `git switch -c recovered/<name> backup/finalize-2026-12-11/remote/<name>`. Source PRs are closed as superseded only after their commits have been preserved on the pushed consolidation branch. The obsolete prototype is recoverable from its backup tag.
 
-## Final outcome
+## Merge record
 
-Pending final checks and GitHub merge.
+[PR #72](https://github.com/HassanG04/ecommerce-lolys-shop/pull/72) records the latest checks, review and merge outcome. Check the latest commit before retiring its branch. Source PR closure alone does not establish that main contains the changes.

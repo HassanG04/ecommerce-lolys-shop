@@ -28,11 +28,12 @@ export default defineConfig({
               name: 'react-vendor',
               priority: 20,
               test(id) {
+                // Let query helpers follow their consumers instead of pulling
+                // every lazy mutation helper into the initial vendor download.
                 if (
                   id.includes('node_modules/react/') ||
                   id.includes('node_modules/react-dom/') ||
                   id.includes('node_modules/scheduler/') ||
-                  id.includes('node_modules/@tanstack/') ||
                   id.includes('node_modules/i18next/') ||
                   id.includes('node_modules/react-i18next/') ||
                   id.includes('node_modules/react-router') ||
