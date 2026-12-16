@@ -2,11 +2,11 @@
 
 Current task: Finalize [PR #72](https://github.com/HassanG04/ecommerce-lolys-shop/pull/72) and retire superseded GitHub branches.
 
-Completed: Rechecked all original remote backups and archived the new #73 tip. Its TypeScript ESLint and minimatch updates are already present. Let Vite split query helpers by usage. Kept the local interview guide out of the proposed main tree.
+Completed: Rechecked all original remote backups and archived the new #73 tip. Its TypeScript ESLint and minimatch updates are already present. Let Vite split query helpers by usage. Kept the local interview guide out of the proposed main tree. Patched development dependency semver from 6.3.1 to 6.3.2 after the December 16 audit.
 
-Files changed: `vite.config.ts`, `README.md`, tracking of `details.md`, the repository finalization handoff and this log.
+Files changed: `vite.config.ts`, `package-lock.json`, `README.md`, tracking of `details.md`, the repository finalization handoff and this log.
 
-Tests executed: The initial combined GitHub run passed eight of nine jobs. Local production build and bundle check passed after the fix at 199,869 of 200,000 compressed bytes. Compared the changed dependency entries from #73 with the consolidated lockfile.
+Tests executed: The initial combined GitHub run passed eight of nine jobs. Local production build and bundle check passed after the fix at 199,869 of 200,000 compressed bytes. Compared the changed dependency entries from #73 with the consolidated lockfile. The patched lockfile audit reported zero vulnerabilities.
 
 Problems found: The first GitHub build exceeded the budget by 57 bytes. The initial PR and a backup tag already included the locally excluded study guide. GitHub requires an approving review before merge.
 
